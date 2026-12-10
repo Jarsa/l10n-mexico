@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 19.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-08 00:04+0000\n"
-"PO-Revision-Date: 2026-12-08 00:04+0000\n"
+"POT-Creation-Date: 2026-12-10 20:03+0000\n"
+"PO-Revision-Date: 2026-12-10 20:03+0000\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "MIME-Version: 1.0\n"
@@ -28,15 +28,17 @@ msgstr "Nombre en pantalla"
 #. module: l10n_mx_res_partner_csf
 #: model:ir.model.fields,field_description:l10n_mx_res_partner_csf.field_res_partner__id
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: l10n_mx_res_partner_csf
+#: model:ir.model.fields,field_description:l10n_mx_res_partner_csf.field_l10n_mx_cfdi_issuer__l10n_mx_csf_file
 #: model:ir.model.fields,field_description:l10n_mx_res_partner_csf.field_res_partner__l10n_mx_csf_file
 #: model:ir.model.fields,field_description:l10n_mx_res_partner_csf.field_res_users__l10n_mx_csf_file
 msgid "Tax Status Certificate"
 msgstr "Constancia de situación fiscal"
 
 #. module: l10n_mx_res_partner_csf
+#: model:ir.model.fields,field_description:l10n_mx_res_partner_csf.field_l10n_mx_cfdi_issuer__l10n_mx_csf_filename
 #: model:ir.model.fields,field_description:l10n_mx_res_partner_csf.field_res_partner__l10n_mx_csf_filename
 #: model:ir.model.fields,field_description:l10n_mx_res_partner_csf.field_res_users__l10n_mx_csf_filename
 msgid "Tax Status Certificate Filename"

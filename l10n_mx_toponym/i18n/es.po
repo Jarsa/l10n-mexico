@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 19.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-17 10:50+0000\n"
-"PO-Revision-Date: 2026-11-17 10:50+0000\n"
+"POT-Creation-Date: 2026-12-10 20:03+0000\n"
+"PO-Revision-Date: 2026-12-10 20:03+0000\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "Language: es_MX\n"
@@ -2336,7 +2336,7 @@ msgstr ""
 #. module: l10n_mx_toponym
 #: model:ir.model.fields,field_description:l10n_mx_toponym.field_l10n_mx_edi_res_locality__code
 msgid "Code"
-msgstr ""
+msgstr "Código"
 
 #. module: l10n_mx_toponym
 #: model:ir.model.fields,field_description:l10n_mx_toponym.field_res_city__l10n_mx_edi_code
@@ -2391,6 +2391,7 @@ msgid "Colonia Anáhuac"
 msgstr ""
 
 #. module: l10n_mx_toponym
+#: model:ir.model.fields,field_description:l10n_mx_toponym.field_l10n_mx_cfdi_issuer__l10n_mx_edi_colony
 #: model:ir.model.fields,field_description:l10n_mx_toponym.field_res_city_zip__l10n_mx_edi_colony
 #: model:ir.model.fields,field_description:l10n_mx_toponym.field_res_company__l10n_mx_edi_colony
 #: model:ir.model.fields,field_description:l10n_mx_toponym.field_res_partner__l10n_mx_edi_colony
@@ -2399,6 +2400,7 @@ msgid "Colony"
 msgstr "Colonia"
 
 #. module: l10n_mx_toponym
+#: model:ir.model.fields,field_description:l10n_mx_toponym.field_l10n_mx_cfdi_issuer__l10n_mx_edi_colony_code
 #: model:ir.model.fields,field_description:l10n_mx_toponym.field_res_city_zip__l10n_mx_edi_colony_code
 #: model:ir.model.fields,field_description:l10n_mx_toponym.field_res_company__l10n_mx_edi_colony_code
 #: model:ir.model.fields,field_description:l10n_mx_toponym.field_res_partner__l10n_mx_edi_colony_code
@@ -2719,12 +2721,12 @@ msgstr ""
 #. module: l10n_mx_toponym
 #: model:ir.model.fields,field_description:l10n_mx_toponym.field_l10n_mx_edi_res_locality__create_uid
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: l10n_mx_toponym
 #: model:ir.model.fields,field_description:l10n_mx_toponym.field_l10n_mx_edi_res_locality__create_date
 msgid "Created on"
-msgstr ""
+msgstr "Creado el"
 
 #. module: l10n_mx_toponym
 #: model:res.city,name:l10n_mx_toponym.res_city_mx_tam_010
@@ -3005,7 +3007,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:l10n_mx_toponym.field_res_country__display_name
 #: model:ir.model.fields,field_description:l10n_mx_toponym.field_res_partner__display_name
 msgid "Display Name"
-msgstr "Nombre desplegado"
+msgstr "Nombre en pantalla"
 
 #. module: l10n_mx_toponym
 #: model:res.city,name:l10n_mx_toponym.res_city_mx_son_024
@@ -4223,7 +4225,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:l10n_mx_toponym.field_res_country__id
 #: model:ir.model.fields,field_description:l10n_mx_toponym.field_res_partner__id
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: l10n_mx_toponym
 #: model:res.city,name:l10n_mx_toponym.res_city_mx_chh_034
@@ -5147,12 +5149,12 @@ msgstr ""
 #. module: l10n_mx_toponym
 #: model:ir.model.fields,field_description:l10n_mx_toponym.field_l10n_mx_edi_res_locality__write_uid
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: l10n_mx_toponym
 #: model:ir.model.fields,field_description:l10n_mx_toponym.field_l10n_mx_edi_res_locality__write_date
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización el"
 
 #. module: l10n_mx_toponym
 #: model:res.city,name:l10n_mx_toponym.res_city_mx_gro_040
@@ -5208,6 +5210,7 @@ msgstr ""
 
 #. module: l10n_mx_toponym
 #: model:ir.model,name:l10n_mx_toponym.model_l10n_mx_edi_res_locality
+#: model:ir.model.fields,field_description:l10n_mx_toponym.field_l10n_mx_cfdi_issuer__l10n_mx_edi_locality_id
 #: model:ir.model.fields,field_description:l10n_mx_toponym.field_res_city_zip__l10n_mx_edi_locality_id
 #: model:ir.model.fields,field_description:l10n_mx_toponym.field_res_company__l10n_mx_edi_locality_id
 #: model:ir.model.fields,field_description:l10n_mx_toponym.field_res_partner__l10n_mx_edi_locality_id
@@ -5679,7 +5682,8 @@ msgstr ""
 #. module: l10n_mx_toponym
 #: model:ir.actions.server,name:l10n_mx_toponym.ir_cron_sepomex_refresh_ir_actions_server
 msgid "Mexico: update the zip catalog from Correos de México"
-msgstr "México: actualizar el catálogo de códigos postales de Correos de México"
+msgstr ""
+"México: actualizar el catálogo de códigos postales de Correos de México"
 
 #. module: l10n_mx_toponym
 #: model:res.city,name:l10n_mx_toponym.res_city_mx_slp_021
@@ -6032,7 +6036,7 @@ msgstr ""
 #. module: l10n_mx_toponym
 #: model:ir.model.fields,field_description:l10n_mx_toponym.field_l10n_mx_edi_res_locality__name
 msgid "Name"
-msgstr ""
+msgstr "Nombre"
 
 #. module: l10n_mx_toponym
 #: model:res.city,name:l10n_mx_toponym.res_city_mx_chh_048
@@ -10652,7 +10656,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:l10n_mx_toponym.field_l10n_mx_edi_res_locality__state_id
 #: model_terms:ir.ui.view,arch_db:l10n_mx_toponym.mx_partner_address_form
 msgid "State"
-msgstr ""
+msgstr "Estado"
 
 #. module: l10n_mx_toponym
 #: model_terms:ir.ui.view,arch_db:l10n_mx_toponym.mx_partner_address_form

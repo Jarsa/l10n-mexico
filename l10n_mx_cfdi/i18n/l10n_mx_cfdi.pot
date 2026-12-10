@@ -6,17 +6,14 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 19.0\n"
 "Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 20:12+0000\n"
+"PO-Revision-Date: 2026-12-10 20:12+0000\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: \n"
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__supplier_invoice_count
-msgid "# Vendor Bills"
-msgstr ""
 
 #. module: l10n_mx_cfdi
 #: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.cfdi_signature_data
@@ -178,21 +175,6 @@ msgid "A certificate is already published with this serie and number."
 msgstr ""
 
 #. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__account_move_count
-msgid "Account Move Count"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__property_account_payable_id
-msgid "Account Payable"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__property_account_receivable_id
-msgid "Account Receivable"
-msgstr ""
-
-#. module: l10n_mx_cfdi
 #: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__message_needaction
 msgid "Action Needed"
 msgstr ""
@@ -276,28 +258,6 @@ msgid "Attachment Count"
 msgstr ""
 
 #. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__autopost_bills
-msgid "Auto-post bills"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__autopost_bills
-msgid "Automatically post bills for this trusted partner"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__receipt_reminder_email
-msgid ""
-"Automatically send a confirmation email to the vendor X days before the "
-"expected receipt date, asking him to confirm the exact date."
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__available_invoice_template_pdf_report_ids
-msgid "Available Invoice Template Pdf Report"
-msgstr ""
-
-#. module: l10n_mx_cfdi
 #: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__avatar_1920
 msgid "Avatar"
 msgstr ""
@@ -323,11 +283,6 @@ msgid "Avatar 512"
 msgstr ""
 
 #. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__bank_account_count
-msgid "Bank"
-msgstr ""
-
-#. module: l10n_mx_cfdi
 #: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__bank_ids
 msgid "Banks"
 msgstr ""
@@ -343,6 +298,11 @@ msgid "Blacklist"
 msgstr ""
 
 #. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__phone_blacklisted
+msgid "Blacklisted Phone is Phone"
+msgstr ""
+
+#. module: l10n_mx_cfdi
 #: model:ir.model.fields.selection,name:l10n_mx_cfdi.selection__l10n_mx_cfdi_document__state__draft
 msgid "Borrador"
 msgstr ""
@@ -350,11 +310,6 @@ msgstr ""
 #. module: l10n_mx_cfdi
 #: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__message_bounce
 msgid "Bounce"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__buyer_id
-msgid "Buyer"
 msgstr ""
 
 #. module: l10n_mx_cfdi
@@ -584,11 +539,6 @@ msgid "Companies"
 msgstr ""
 
 #. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__ref_company_ids
-msgid "Companies that refers to partner"
-msgstr ""
-
-#. module: l10n_mx_cfdi
 #: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document__company_id
 #: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__company_id
 #: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_series__company_id
@@ -697,41 +647,6 @@ msgid "Credentials"
 msgstr ""
 
 #. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__credit_limit
-msgid "Credit Limit"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__credit_to_invoice
-msgid "Credit To Invoice"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__credit_limit
-msgid "Credit limit specific to this partner."
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__currency_id
-msgid "Currency"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__property_stock_customer
-msgid "Customer Location"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__property_payment_term_id
-msgid "Customer Payment Terms"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__customer_rank
-msgid "Customer Rank"
-msgstr ""
-
-#. module: l10n_mx_cfdi
 #: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.l10n_mx_cfdi_series_form_view
 msgid "Código"
 msgstr ""
@@ -753,28 +668,8 @@ msgid "Código de impuesto"
 msgstr ""
 
 #. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__reminder_date_before_receipt
-msgid "Days Before Receipt"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__days_sales_outstanding
-msgid "Days Sales Outstanding (DSO)"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__group_rfq
-msgid ""
-"Define if RFQ should be grouped         together based on expected arrival, except for dropship operations.\n"
-"         On Order: Replenishment needs will be grouped together except for MTO.\n"
-"         Daily: Replenishment needs will be grouped if the expected arrival is the same day\n"
-"         Weekly: Replenishment needs will be grouped if the expected arrival is the same week or week day\n"
-"         Always: Replenishment needs will always be grouped."
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__trust
-msgid "Degree of trust you have in this debtor"
+#: model:product.template,name:l10n_mx_cfdi.demo_cfdi_product_template
+msgid "Demo CFDI Product"
 msgstr ""
 
 #. module: l10n_mx_cfdi
@@ -797,16 +692,6 @@ msgstr ""
 #: code:addons/l10n_mx_cfdi/models/cfdi_issuer.py:0
 #: code:addons/l10n_mx_cfdi/models/cfdi_service.py:0
 msgid "Digital certificate not configured."
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__display_invoice_edi_format
-msgid "Display Invoice Edi Format"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__display_invoice_template_pdf_report_id
-msgid "Display Invoice Template Pdf Report"
 msgstr ""
 
 #. module: l10n_mx_cfdi
@@ -854,11 +739,6 @@ msgid "Door"
 msgstr ""
 
 #. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__duplicate_bank_partner_ids
-msgid "Duplicate Bank Partner"
-msgstr ""
-
-#. module: l10n_mx_cfdi
 #: model:ir.model.fields.selection,name:l10n_mx_cfdi.selection__l10n_mx_cfdi_document__type__e
 msgid "Egreso"
 msgstr ""
@@ -879,6 +759,7 @@ msgstr ""
 #. module: l10n_mx_cfdi
 #: model:ir.model,name:l10n_mx_cfdi.model_l10n_mx_cfdi_issuer
 #: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document__issuer_id
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_series__issuer_id
 #: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.cfdi_issuer_data
 #: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.default_issuer_data
 msgid "Emisor"
@@ -981,6 +862,13 @@ msgid "Fecha de timbrado"
 msgstr ""
 
 #. module: l10n_mx_cfdi
+#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__phone_sanitized
+msgid ""
+"Field used to store sanitized phone number. Helps speeding up searches and "
+"comparisons."
+msgstr ""
+
+#. module: l10n_mx_cfdi
 #: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document__files_in_cache
 msgid "Files In Cache"
 msgstr ""
@@ -996,23 +884,8 @@ msgid "Firma del SAT"
 msgstr ""
 
 #. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__fiscal_country_codes
-msgid "Fiscal Country Codes"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__fiscal_country_group_codes
-msgid "Fiscal Country Group Codes"
-msgstr ""
-
-#. module: l10n_mx_cfdi
 #: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__fiscal_name
 msgid "Fiscal Name"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__property_account_position_id
-msgid "Fiscal Position"
 msgstr ""
 
 #. module: l10n_mx_cfdi
@@ -1064,16 +937,6 @@ msgstr ""
 #. module: l10n_mx_cfdi
 #: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__partner_longitude
 msgid "Geo Longitude"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__date_localization
-msgid "Geolocation Date"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__group_rfq
-msgid "Group RFQ"
 msgstr ""
 
 #. module: l10n_mx_cfdi
@@ -1137,13 +1000,10 @@ msgid ""
 msgstr ""
 
 #. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__ignore_abnormal_invoice_amount
-msgid "Ignore Abnormal Invoice Amount"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__ignore_abnormal_invoice_date
-msgid "Ignore Abnormal Invoice Date"
+#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__phone_sanitized_blacklisted
+msgid ""
+"If the sanitized phone number is on the blacklist, the contact won't receive"
+" mass mailing sms anymore, from any list"
 msgstr ""
 
 #. module: l10n_mx_cfdi
@@ -1182,6 +1042,14 @@ msgid "Independiente"
 msgstr ""
 
 #. module: l10n_mx_cfdi
+#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__phone_blacklisted
+msgid ""
+"Indicates if a blacklisted sanitized phone number is a phone number. Helps "
+"distinguish which number is blacklisted             when there is both a "
+"mobile and phone field in a model."
+msgstr ""
+
+#. module: l10n_mx_cfdi
 #: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__industry_id
 msgid "Industry"
 msgstr ""
@@ -1213,26 +1081,6 @@ msgstr ""
 #. odoo-python
 #: code:addons/l10n_mx_cfdi/models/cfdi_service.py:0
 msgid "Invalid digital certificate: %s"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__invoice_edi_format_store
-msgid "Invoice Edi Format Store"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__invoice_template_pdf_report_id
-msgid "Invoice report"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__invoice_sending_method
-msgid "Invoice sending"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__invoice_ids
-msgid "Invoices"
 msgstr ""
 
 #. module: l10n_mx_cfdi
@@ -1271,6 +1119,13 @@ msgstr ""
 #. odoo-python
 #: code:addons/l10n_mx_cfdi/models/cfdi_service.py:0
 msgid "Issuer is required to stamp a CFDI."
+msgstr ""
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_series__issuer_id
+msgid ""
+"Issuer that numbers its CFDI with this series. Leave it empty to share the "
+"series with every issuer that has no series of its own."
 msgstr ""
 
 #. module: l10n_mx_cfdi
@@ -1326,21 +1181,6 @@ msgstr ""
 #. module: l10n_mx_cfdi
 #: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__message_has_error
 msgid "Message Delivery error"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__purchase_warn_msg
-msgid "Message for Purchase Order"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__sale_warn_msg
-msgid "Message for Sales Order"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__picking_warn_msg
-msgid "Message for Stock Picking"
 msgstr ""
 
 #. module: l10n_mx_cfdi
@@ -1453,11 +1293,6 @@ msgid "Number of Actions"
 msgstr ""
 
 #. module: l10n_mx_cfdi
-#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__reminder_date_before_receipt
-msgid "Number of days to send reminder email before the promised receipt date"
-msgstr ""
-
-#. module: l10n_mx_cfdi
 #: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__message_has_error_counter
 msgid "Number of errors"
 msgstr ""
@@ -1492,19 +1327,6 @@ msgstr ""
 #. module: l10n_mx_cfdi
 #: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__offline_since
 msgid "Offline since"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__on_time_rate
-msgid "On-Time Delivery Rate"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__on_time_rate
-msgid ""
-"Over the past x days; the number of products received on time divided by the"
-" number of ordered products.x is either the System Parameter "
-"purchase_stock.on_time_delivery_days or the default 365"
 msgstr ""
 
 #. module: l10n_mx_cfdi
@@ -1588,26 +1410,6 @@ msgid "Partner"
 msgstr ""
 
 #. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__partner_company_registry_placeholder
-msgid "Partner Company Registry Placeholder"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__contract_ids
-msgid "Partner Contracts"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__use_partner_credit_limit
-msgid "Partner Limit"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__partner_vat_placeholder
-msgid "Partner Vat Placeholder"
-msgstr ""
-
-#. module: l10n_mx_cfdi
 #: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__same_company_registry_partner_id
 msgid "Partner with same Company Registry"
 msgstr ""
@@ -1638,16 +1440,6 @@ msgid "Payment Method"
 msgstr ""
 
 #. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__payment_token_count
-msgid "Payment Token Count"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__payment_token_ids
-msgid "Payment Tokens"
-msgstr ""
-
-#. module: l10n_mx_cfdi
 #: model:ir.model.fields.selection,name:l10n_mx_cfdi.selection__l10n_mx_cfdi_document__state__pending
 msgid "Pendiente"
 msgstr ""
@@ -1660,6 +1452,16 @@ msgstr ""
 #. module: l10n_mx_cfdi
 #: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__phone
 msgid "Phone"
+msgstr ""
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__phone_sanitized_blacklisted
+msgid "Phone Blacklisted"
+msgstr ""
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__phone_mobile_search
+msgid "Phone Number"
 msgstr ""
 
 #. module: l10n_mx_cfdi
@@ -1703,16 +1505,6 @@ msgid "Properties Base Definition"
 msgstr ""
 
 #. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__property_inbound_payment_method_line_id
-msgid "Property Inbound Payment Method Line"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__property_outbound_payment_method_line_id
-msgid "Property Outbound Payment Method Line"
-msgstr ""
-
-#. module: l10n_mx_cfdi
 #: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_cfdi_service__provider
 msgid "Provider"
 msgstr ""
@@ -1735,13 +1527,8 @@ msgid ""
 msgstr ""
 
 #. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__purchase_line_ids
-msgid "Purchase Lines"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__purchase_order_count
-msgid "Purchase Order Count"
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.view_cfdi_issuer
+msgid "RFC"
 msgstr ""
 
 #. module: l10n_mx_cfdi
@@ -1752,11 +1539,6 @@ msgstr ""
 #. module: l10n_mx_cfdi
 #: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__fiscal_name
 msgid "Razón Social del Emisor"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__receipt_reminder_email
-msgid "Receipt Reminder"
 msgstr ""
 
 #. module: l10n_mx_cfdi
@@ -1808,16 +1590,6 @@ msgid "Rtc Session"
 msgstr ""
 
 #. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__sale_order_count
-msgid "Sale Order Count"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__sale_order_ids
-msgid "Sales Order"
-msgstr ""
-
-#. module: l10n_mx_cfdi
 #: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__user_id
 msgid "Salesperson"
 msgstr ""
@@ -1825,6 +1597,11 @@ msgstr ""
 #. module: l10n_mx_cfdi
 #: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_cfdi_service__sandbox_mode
 msgid "Sandbox Mode"
+msgstr ""
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__phone_sanitized
+msgid "Sanitized Number"
 msgstr ""
 
 #. module: l10n_mx_cfdi
@@ -1870,18 +1647,8 @@ msgid "Servicio"
 msgstr ""
 
 #. module: l10n_mx_cfdi
-#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__use_partner_credit_limit
-msgid "Set a value greater than 0.0 to activate a credit limit check"
-msgstr ""
-
-#. module: l10n_mx_cfdi
 #: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__partner_share
 msgid "Share Partner"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__show_credit_limit
-msgid "Show Credit Limit"
 msgstr ""
 
 #. module: l10n_mx_cfdi
@@ -1972,31 +1739,6 @@ msgid "Suffix value of the record for the sequence"
 msgstr ""
 
 #. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__suggest_based_on
-msgid "Suggest Based On"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__suggest_days
-msgid "Suggest Days"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__suggest_percent
-msgid "Suggest Percent"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__property_purchase_currency_id
-msgid "Supplier Currency"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__supplier_rank
-msgid "Supplier Rank"
-msgstr ""
-
-#. module: l10n_mx_cfdi
 #: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_cfdi_service__supports_cancel
 #: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document__pac_supports_cancel
 msgid "Supports Cancel"
@@ -2069,12 +1811,6 @@ msgid "The configured PAC does not support CFDI cancellation."
 msgstr ""
 
 #. module: l10n_mx_cfdi
-#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__property_account_position_id
-msgid ""
-"The fiscal position determines the taxes/accounts used for this contact."
-msgstr ""
-
-#. module: l10n_mx_cfdi
 #: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__user_id
 msgid "The internal user in charge of this contact."
 msgstr ""
@@ -2116,18 +1852,6 @@ msgid "The selected PAC does not support this operation: %s"
 msgstr ""
 
 #. module: l10n_mx_cfdi
-#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__property_stock_customer
-msgid ""
-"The stock location used as destination when sending goods to this contact."
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__property_stock_supplier
-msgid ""
-"The stock location used as source when receiving goods from this contact."
-msgstr ""
-
-#. module: l10n_mx_cfdi
 #: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__main_user_id
 msgid ""
 "There can be several users related to the same partner. When a single user "
@@ -2151,11 +1875,6 @@ msgid ""
 msgstr ""
 
 #. module: l10n_mx_cfdi
-#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__property_purchase_currency_id
-msgid "This currency will be used for purchases from the current partner"
-msgstr ""
-
-#. module: l10n_mx_cfdi
 #: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__email_normalized
 msgid ""
 "This field is used to search on email address as the primary email field can"
@@ -2175,31 +1894,6 @@ msgstr ""
 #. module: l10n_mx_cfdi
 #: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.view_l10n_mx_cfdi_document_search
 msgid "Tipo"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__total_invoiced
-msgid "Total Invoiced"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__debit
-msgid "Total Payable"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__credit
-msgid "Total Receivable"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__credit
-msgid "Total amount this customer owes you."
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__debit
-msgid "Total amount you have to pay to this vendor."
 msgstr ""
 
 #. module: l10n_mx_cfdi
@@ -2269,16 +1963,6 @@ msgid "Users"
 msgstr ""
 
 #. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__property_stock_supplier
-msgid "Vendor Location"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__property_supplier_payment_term_id
-msgid "Vendor Payment Terms"
-msgstr ""
-
-#. module: l10n_mx_cfdi
 #: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document__version
 msgid "Version"
 msgstr ""
@@ -2286,21 +1970,6 @@ msgstr ""
 #. module: l10n_mx_cfdi
 #: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__website
 msgid "Website Link"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__website_message_ids
-msgid "Website Messages"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__website_message_ids
-msgid "Website communication history"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__group_on
-msgid "Week Day"
 msgstr ""
 
 #. module: l10n_mx_cfdi
@@ -2329,18 +1998,6 @@ msgstr ""
 #. module: l10n_mx_cfdi
 #: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__zip
 msgid "Zip"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__days_sales_outstanding
-msgid ""
-"[(Total Receivable/Total Revenue) * number of days since the first invoice] "
-"for this customer"
-msgstr ""
-
-#. module: l10n_mx_cfdi
-#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__invoice_edi_format
-msgid "eInvoice format"
 msgstr ""
 
 #. module: l10n_mx_cfdi

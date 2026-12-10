@@ -1,0 +1,2110 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* l10n_mx_cfdi
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 20:12+0000\n"
+"PO-Revision-Date: 2026-12-10 20:12+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: l10n_mx_cfdi
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.cfdi_signature_data
+msgid ""
+"<b class=\"m-0 p-0 font-weight-bold\" style=\"font-size: 10px; line-height: 2;\">\n"
+"                    Cadena Original del complemento de Certificación Digital del SAT\n"
+"                </b>"
+msgstr ""
+"<b class=\"m-0 p-0 font-weight-bold\" style=\"font-size: 10px; line-height: 2;\">\n"
+"                    Cadena Original del complemento de Certificación Digital del SAT\n"
+"                </b>"
+
+#. module: l10n_mx_cfdi
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.cfdi_signature_data
+msgid ""
+"<b class=\"m-0 p-0 font-weight-bold\" style=\"font-size: 10px; line-height: 2;\">\n"
+"                    Sello Digital del CFDI\n"
+"                </b>"
+msgstr ""
+"<b class=\"m-0 p-0 font-weight-bold\" style=\"font-size: 10px; line-height: 2;\">\n"
+"                    Sello Digital del CFDI\n"
+"                </b>"
+
+#. module: l10n_mx_cfdi
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.cfdi_signature_data
+msgid ""
+"<b class=\"m-0 p-0 font-weight-bold\" style=\"font-size: 10px; line-height: 2;\">\n"
+"                    Sello Digital del SAT\n"
+"                </b>"
+msgstr ""
+"<b class=\"m-0 p-0 font-weight-bold\" style=\"font-size: 10px; line-height: 2;\">\n"
+"                    Sello Digital del SAT\n"
+"                </b>"
+
+#. module: l10n_mx_cfdi
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.cfdi_receiver_data
+msgid "<b class=\"mr-1\">Uso de CFDI:</b>"
+msgstr "<b class=\"mr-1\">Uso de CFDI:</b>"
+
+#. module: l10n_mx_cfdi
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.cfdi_payment_data
+msgid "<b class=\"pl-2\">Moneda</b>"
+msgstr "<b class=\"pl-2\">Moneda</b>"
+
+#. module: l10n_mx_cfdi
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.cfdi_payment_data
+msgid "<b class=\"pl-2\">Método de Pago</b>"
+msgstr "<b class=\"pl-2\">Método de pago</b>"
+
+#. module: l10n_mx_cfdi
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.cfdi_id_data
+msgid "<b>Fecha / Hora de Emisión:</b>"
+msgstr "<b>Fecha/hora de emisión:</b>"
+
+#. module: l10n_mx_cfdi
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.cfdi_signature_data
+msgid "<b>Fecha/Hora Certificación</b>"
+msgstr "<b>Fecha/hora de certificación</b>"
+
+#. module: l10n_mx_cfdi
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.cfdi_id_data
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.cfdi_signature_data
+msgid "<b>Folio Fiscal:</b>"
+msgstr "<b>Folio fiscal (UUID):</b>"
+
+#. module: l10n_mx_cfdi
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.cfdi_related_documents
+msgid "<b>Folio Relacionado</b>"
+msgstr "<b>Folio relacionado</b>"
+
+#. module: l10n_mx_cfdi
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.cfdi_payment_data
+msgid "<b>Forma de Pago</b>"
+msgstr "<b>Forma de pago</b>"
+
+#. module: l10n_mx_cfdi
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.cfdi_id_data
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.cfdi_signature_data
+msgid "<b>No. de Certificado Digital:</b>"
+msgstr "<b>No. de certificado de sello digital:</b>"
+
+#. module: l10n_mx_cfdi
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.cfdi_signature_data
+msgid "<b>Número de Serie Certificado del SAT</b>"
+msgstr "<b>No. de serie del certificado del SAT</b>"
+
+#. module: l10n_mx_cfdi
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.cfdi_signature_data
+msgid "<b>RFC del PAC</b>"
+msgstr "<b>RFC del PAC</b>"
+
+#. module: l10n_mx_cfdi
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.cfdi_signature_data
+msgid "<b>Tipo de Comprobante:</b>"
+msgstr "<b>Tipo de comprobante:</b>"
+
+#. module: l10n_mx_cfdi
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.cfdi_related_documents
+msgid "<b>Tipo de Relación</b>"
+msgstr "<b>Tipo de relación</b>"
+
+#. module: l10n_mx_cfdi
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.cfdi_related_documents
+msgid "<b>UUID</b>"
+msgstr "<b>UUID</b>"
+
+#. module: l10n_mx_cfdi
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.cfdi_signature_data
+msgid "<b>Versión: 4.0</b>"
+msgstr "<b>Versión: 4.0</b>"
+
+#. module: l10n_mx_cfdi
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.cfdi_issuer_data
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.cfdi_receiver_data
+msgid ""
+"<br/>\n"
+"\n"
+"        <b class=\"mr-1\">Régimen Fiscal:</b>"
+msgstr ""
+"<br/>\n"
+"\n"
+"        <b class=\"mr-1\">Régimen fiscal:</b>"
+
+#. module: l10n_mx_cfdi
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.cfdi_receiver_data
+msgid ""
+"<br/>\n"
+"\n"
+"        <br/>\n"
+"        <b class=\"mr-1\">Código Postal:</b>"
+msgstr ""
+"<br/>\n"
+"\n"
+"        <br/>\n"
+"        <b class=\"mr-1\">Código Postal:</b>"
+
+#. module: l10n_mx_cfdi
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.cfdi_issuer_data
+msgid ""
+"<br/>\n"
+"\n"
+"        <br/>\n"
+"        <b class=\"mr-1\">Lugar de Expedición:</b>"
+msgstr ""
+"<br/>\n"
+"\n"
+"        <br/>\n"
+"        <b class=\"mr-1\">Lugar de expedición:</b>"
+
+#. module: l10n_mx_cfdi
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.view_cfdi_issuer
+msgid ""
+"<i class=\"fa fa-check-circle mr-2\" role=\"img\" aria-label=\"Alert\" title=\"Alert\" invisible=\"registered == False\"/>\n"
+"                        <span>El emisor está registrado y listo para ser usado.</span>"
+msgstr ""
+"<i class=\"fa fa-check-circle mr-2\" role=\"img\" aria-label=\"Alerta\" title=\"Alerta\" invisible=\"registered == False\"/>\n"
+"                        <span>El emisor está registrado y listo para usarse.</span>"
+
+#. module: l10n_mx_cfdi
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.view_cfdi_issuer
+msgid ""
+"<i class=\"fa fa-exclamation-triangle mr-2\" role=\"img\" aria-label=\"Alert\" title=\"Alert\"/>\n"
+"                        <span>El emisor no tiene un CSD local validado. Use Registrar\n"
+"                            para validar el certificado.\n"
+"                        </span>"
+msgstr ""
+"<i class=\"fa fa-exclamation-triangle mr-2\" role=\"img\" aria-label=\"Alerta\" title=\"Alerta\"/>\n"
+"                        <span>El emisor no tiene un CSD local validado. Usa Registrar\n"
+"                            para validar el certificado.\n"
+"                        </span>"
+
+#. module: l10n_mx_cfdi
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.view_cfdi_issuer
+msgid ""
+"<i class=\"fa fa-exclamation-triangle mr-2\" role=\"img\" aria-label=\"Alert\" title=\"Alert\"/>\n"
+"                        <span>Este PAC no requiere registro del emisor. Cargue el\n"
+"                            certificado, la llave y la contraseña del CSD para emitir.\n"
+"                        </span>"
+msgstr ""
+"<i class=\"fa fa-exclamation-triangle mr-2\" role=\"img\" aria-label=\"Alerta\" title=\"Alerta\"/>\n"
+"                        <span>Este PAC no requiere registro del emisor. Carga el\n"
+"                            certificado, la llave y la contraseña del CSD para emitir.\n"
+"                        </span>"
+
+#. module: l10n_mx_cfdi
+#. odoo-python
+#: code:addons/l10n_mx_cfdi/models/cfdi_document.py:0
+msgid "A certificate is already published with this serie and number."
+msgstr "Ya hay un certificado publicado con esta serie y número."
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__message_needaction
+msgid "Action Needed"
+msgstr "Se requiere una acción"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__active
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_series__active
+msgid "Active"
+msgstr "Activo"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__active_lang_count
+msgid "Active Lang Count"
+msgstr "Número de idiomas activos"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__activity_ids
+msgid "Activities"
+msgstr "Actividades"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "Decoración de la actividad de excepción"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__activity_state
+msgid "Activity State"
+msgstr "Estado de la actividad"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "Icono del tipo de actividad"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_series__number_next_actual
+msgid "Actual Next Number"
+msgstr "Número siguiente real"
+
+#. module: l10n_mx_cfdi
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.view_l10n_mx_cfdi_document_form
+msgid "Acuse de Solicitud de Cancelación"
+msgstr "Acuse de Solicitud de Cancelación"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document__cancellation_request_proof_file
+msgid "Acuse de solicitud de cancelación"
+msgstr "Acuse de solicitud de cancelación"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__type
+msgid "Address Type"
+msgstr "Tipo de dirección"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__type_address_label
+msgid "Address Type Description"
+msgstr "Descripción del tipo de dirección"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__lang
+msgid ""
+"All the emails and documents sent to this contact will be translated in this"
+" language."
+msgstr ""
+"Todos los correos electrónicos y documentos enviados a este contacto se "
+"traducirán a este idioma."
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document__pdf_file
+msgid "Archivo PDF"
+msgstr "Archivo PDF"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document__xml_file
+msgid "Archivo XML"
+msgstr "Archivo XML"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__message_attachment_count
+msgid "Attachment Count"
+msgstr "Número de archivos adjuntos"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__avatar_1920
+msgid "Avatar"
+msgstr "Avatar"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__avatar_1024
+msgid "Avatar 1024"
+msgstr "Avatar 1024"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__avatar_128
+msgid "Avatar 128"
+msgstr "Avatar 128"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__avatar_256
+msgid "Avatar 256"
+msgstr "Avatar 256"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__avatar_512
+msgid "Avatar 512"
+msgstr "Avatar 512"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__bank_ids
+msgid "Banks"
+msgstr "Bancos"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__barcode
+msgid "Barcode"
+msgstr "Código de barras"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__is_blacklisted
+msgid "Blacklist"
+msgstr "Lista de exclusión"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__phone_blacklisted
+msgid "Blacklisted Phone is Phone"
+msgstr "El teléfono en la lista de exclusión es un teléfono fijo"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields.selection,name:l10n_mx_cfdi.selection__l10n_mx_cfdi_document__state__draft
+msgid "Borrador"
+msgstr "Borrador"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__message_bounce
+msgid "Bounce"
+msgstr "Devuelto"
+
+#. module: l10n_mx_cfdi
+#: model:ir.ui.menu,name:l10n_mx_cfdi.cfdi_menu
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.product_template_form_view_inherit
+msgid "CFDI"
+msgstr "CFDI"
+
+#. module: l10n_mx_cfdi
+#. odoo-python
+#: code:addons/l10n_mx_cfdi/models/cfdi_document.py:0
+msgid ""
+"CFDI %(name)s: cancellation status %(status)s (document state: %(state)s)."
+msgstr ""
+"CFDI %(name)s: estado de cancelación %(status)s (estado del documento: "
+"%(state)s)."
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document__l10n_mx_cfdi_auto
+msgid "CFDI Automatico"
+msgstr "CFDI automático"
+
+#. module: l10n_mx_cfdi
+#: model:ir.actions.act_window,name:l10n_mx_cfdi.action_l10n_mx_cfdi_documents
+msgid "CFDI Documents"
+msgstr "Documentos CFDI"
+
+#. module: l10n_mx_cfdi
+#: model:ir.actions.act_window,name:l10n_mx_cfdi.action_l10n_mx_cfdi_documents_issued
+#: model:ir.ui.menu,name:l10n_mx_cfdi.menu_cfdi_documents_issued
+msgid "CFDI Emitidos"
+msgstr "CFDI emitidos"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document__l10n_mx_cfdi_enabled
+msgid "CFDI Habilitado"
+msgstr "CFDI habilitado"
+
+#. module: l10n_mx_cfdi
+#: model:ir.actions.act_window,name:l10n_mx_cfdi.action_l10n_mx_cfdi_issuer
+msgid "CFDI Issuers"
+msgstr "Emisores de CFDI"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model,name:l10n_mx_cfdi.model_l10n_mx_cfdi_series
+msgid "CFDI Series"
+msgstr "Series de CFDI"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model,name:l10n_mx_cfdi.model_l10n_mx_cfdi_cfdi_service
+msgid "CFDI Service Settings"
+msgstr "Configuración del servicio de CFDI"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model,name:l10n_mx_cfdi.model_l10n_mx_cfdi_cfdi_service_topup
+msgid "CFDI Service Top Up"
+msgstr "Recarga de timbres del servicio de CFDI"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__cfdi_use_id
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_res_partner__cfdi_use_id
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_res_users__cfdi_use_id
+msgid "CFDI Usage"
+msgstr "Uso de CFDI"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model,name:l10n_mx_cfdi.model_l10n_mx_cfdi_document
+msgid "CFDI document"
+msgstr "Documento CFDI"
+
+#. module: l10n_mx_cfdi
+#. odoo-python
+#: code:addons/l10n_mx_cfdi/models/cfdi_service.py:0
+msgid "CSD RFC %(csd_rfc)s does not match issuer RFC %(issuer_rfc)s."
+msgstr ""
+"El RFC del CSD %(csd_rfc)s no coincide con el RFC del emisor %(issuer_rfc)s."
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document__original_string
+msgid "Cadena original"
+msgstr "Cadena original"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields.selection,name:l10n_mx_cfdi.selection__l10n_mx_cfdi_document__state__pending_cancel
+msgid "Cancelación pendiente"
+msgstr "Cancelación pendiente"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields.selection,name:l10n_mx_cfdi.selection__l10n_mx_cfdi_document__state__canceled
+msgid "Cancelada"
+msgstr "Cancelada"
+
+#. module: l10n_mx_cfdi
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.view_l10n_mx_cfdi_document_search
+msgid "Cancelados"
+msgstr "Cancelados"
+
+#. module: l10n_mx_cfdi
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.view_l10n_mx_cfdi_document_form
+msgid "Cancelar"
+msgstr "Cancelar"
+
+#. module: l10n_mx_cfdi
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.view_cfdi_issuer
+msgid "Cancelar registro"
+msgstr "Cancelar registro"
+
+#. module: l10n_mx_cfdi
+#. odoo-python
+#: code:addons/l10n_mx_cfdi/models/cfdi_document.py:0
+msgid "Cancellation acknowledgment (acuse) was stored."
+msgstr "Se guardó el acuse de cancelación."
+
+#. module: l10n_mx_cfdi
+#. odoo-python
+#: code:addons/l10n_mx_cfdi/models/cfdi_service.py:0
+msgid ""
+"Cancellation request proof must be retrieved from the stored acknowledgment "
+"on the document."
+msgstr ""
+"El acuse de la solicitud de cancelación debe obtenerse del acuse guardado en"
+" el documento."
+
+#. module: l10n_mx_cfdi
+#. odoo-python
+#: code:addons/l10n_mx_cfdi/models/cfdi_document.py:0
+msgid "Cannot cancel CFDI without the stamped XML stored on the document."
+msgstr ""
+"No se puede cancelar el CFDI sin el XML timbrado guardado en el documento."
+
+#. module: l10n_mx_cfdi
+#. odoo-python
+#: code:addons/l10n_mx_cfdi/models/cfdi_service.py:0
+msgid "Cannot cancel CFDI: stamped XML is invalid or missing UUID."
+msgstr ""
+"No se puede cancelar el CFDI: el XML timbrado no es válido o no tiene folio "
+"fiscal (UUID)."
+
+#. module: l10n_mx_cfdi
+#. odoo-python
+#: code:addons/l10n_mx_cfdi/models/cfdi_service.py:0
+msgid "Cannot initialize the PAC client: %s"
+msgstr "No se puede inicializar el cliente del PAC: %s"
+
+#. module: l10n_mx_cfdi
+#. odoo-python
+#: code:addons/l10n_mx_cfdi/models/cfdi_service.py:0
+msgid "Cannot recover CFDI PDF: %s"
+msgstr "No se puede recuperar el PDF del CFDI: %s"
+
+#. module: l10n_mx_cfdi
+#. odoo-python
+#: code:addons/l10n_mx_cfdi/models/cfdi_service.py:0
+msgid "Cannot recover CFDI XML: %s"
+msgstr "No se puede recuperar el XML del CFDI: %s"
+
+#. module: l10n_mx_cfdi
+#. odoo-python
+#: code:addons/l10n_mx_cfdi/models/cfdi_issuer.py:0
+msgid "Cannot register the certificate."
+msgstr "No se puede registrar el certificado."
+
+#. module: l10n_mx_cfdi
+#. odoo-python
+#: code:addons/l10n_mx_cfdi/models/cfdi_service.py:0
+msgid "Cannot upload the CSD to Facturama: %s"
+msgstr "No se puede subir el CSD a Facturama: %s"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_cfdi_service_topup__stamp_number
+msgid "Cantidad de Folios"
+msgstr "Cantidad de folios"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document__cert_data_json
+msgid "Cert Data Json"
+msgstr "Datos del certificado (JSON)"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__certificate_file
+msgid "Certificate File"
+msgstr "Archivo del certificado"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__channel_member_ids
+msgid "Channel Member"
+msgstr "Miembro del canal"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__channel_ids
+msgid "Channels"
+msgstr "Canales"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__is_company
+msgid "Check if the contact is a company, otherwise it is a person"
+msgstr ""
+"Marca esta casilla si el contacto es una empresa. De lo contrario, es una "
+"persona."
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__employee
+msgid "Check this box if this contact is an Employee."
+msgstr "Marca esta casilla si el contacto es un empleado."
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__country_enforce_cities
+msgid ""
+"Check this box to ensure every address created in that country has a 'City' "
+"chosen in the list of the country's cities."
+msgstr ""
+"Selecciona esta casilla para asegurarte de que cada dirección creada en ese "
+"país tenga una \"Ciudad\" elegida en la lista de ciudades del país."
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__city
+msgid "City"
+msgstr "Ciudad"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__city_id
+msgid "City ID"
+msgstr "ID de la ciudad"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__color
+msgid "Color Index"
+msgstr "Índice de color"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__commercial_partner_id
+msgid "Commercial Entity"
+msgstr "Entidad comercial"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model,name:l10n_mx_cfdi.model_res_company
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_cfdi_service__company_ids
+msgid "Companies"
+msgstr "Empresas"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document__company_id
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__company_id
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_series__company_id
+msgid "Company"
+msgstr "Empresa"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__company_registry
+msgid "Company ID"
+msgstr "ID de la empresa"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__company_registry_label
+msgid "Company ID Label"
+msgstr "Etiqueta de identificación de la empresa"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__company_name
+msgid "Company Name"
+msgstr "Nombre de la empresa"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__commercial_company_name
+msgid "Company Name Entity"
+msgstr "Entidad del nombre de la empresa"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__company_registry_placeholder
+msgid "Company Registry Placeholder"
+msgstr "Marcador de posición del registro de la empresa"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__company_type
+msgid "Company Type"
+msgstr "Tipo de empresa"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__contact_address
+msgid "Complete Address"
+msgstr "Dirección completa"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__complete_name
+msgid "Complete Name"
+msgstr "Nombre completo"
+
+#. module: l10n_mx_cfdi
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.view_l10n_mx_cfdi_document_search
+msgid "Comprobante de Pago"
+msgstr "Complemento de pago"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model,name:l10n_mx_cfdi.model_res_partner
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__child_ids
+msgid "Contact"
+msgstr "Contacto"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_cfdi_service_topup__partner_id
+msgid "Contacto"
+msgstr "Contacto"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__message_bounce
+msgid "Counter of the number of bounced emails for this contact"
+msgstr "Número de correos electrónicos devueltos de este contacto"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__country_id
+msgid "Country"
+msgstr "País"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__country_code
+msgid "Country Code"
+msgstr "Código del país"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_res_company__l10n_mx_cfdi_auto
+msgid "Create CFDI on post"
+msgstr "Crear CFDI al publicar"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_cfdi_service__create_uid
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_cfdi_service_topup__create_uid
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document__create_uid
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document_relation__create_uid
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__create_uid
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_series__create_uid
+msgid "Created by"
+msgstr "Creado por"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_cfdi_service__create_date
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_cfdi_service_topup__create_date
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document__create_date
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document_relation__create_date
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__create_date
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_series__create_date
+msgid "Created on"
+msgstr "Creado el"
+
+#. module: l10n_mx_cfdi
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.action_l10n_mx_cfdi_service_form
+msgid "Credentials"
+msgstr "Credenciales"
+
+#. module: l10n_mx_cfdi
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.l10n_mx_cfdi_series_form_view
+msgid "Código"
+msgstr "Código"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document__verification_qr_code
+msgid "Código QR de Verificación"
+msgstr "Código QR de verificación"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_product_product__l10n_mx_cfdi_product_code_id
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_product_template__l10n_mx_cfdi_product_code_id
+msgid "Código de Producto"
+msgstr "Clave de producto o servicio"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document__tax_codes
+msgid "Código de impuesto"
+msgstr "Código de impuesto"
+
+#. module: l10n_mx_cfdi
+#: model:product.template,name:l10n_mx_cfdi.demo_cfdi_product_template
+msgid "Demo CFDI Product"
+msgstr "Producto de demostración de CFDI"
+
+#. module: l10n_mx_cfdi
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.view_l10n_mx_cfdi_document_form
+msgid "Descargar"
+msgstr "Descargar"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields.selection,name:l10n_mx_cfdi.selection__l10n_mx_cfdi_document__state__unknown
+msgid "Desconocido"
+msgstr "Desconocido"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model,name:l10n_mx_cfdi.model_l10n_mx_cfdi_document_relation
+msgid "Describe a relation between two CFDIs"
+msgstr "Describe una relación entre dos CFDI"
+
+#. module: l10n_mx_cfdi
+#. odoo-python
+#: code:addons/l10n_mx_cfdi/models/cfdi_issuer.py:0
+#: code:addons/l10n_mx_cfdi/models/cfdi_service.py:0
+msgid "Digital certificate not configured."
+msgstr "El certificado de sello digital (CSD) no está configurado."
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_cfdi_service__display_name
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_cfdi_service_topup__display_name
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document__display_name
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document_relation__display_name
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__display_name
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_series__display_name
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_product_template__display_name
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_res_company__display_name
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_res_partner__display_name
+msgid "Display Name"
+msgstr "Nombre en pantalla"
+
+#. module: l10n_mx_cfdi
+#. odoo-python
+#: code:addons/l10n_mx_cfdi/models/cfdi_document.py:0
+msgid "Document is not published."
+msgstr "El documento no está publicado."
+
+#. module: l10n_mx_cfdi
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.view_l10n_mx_cfdi_document_form
+msgid "Documento"
+msgstr "Documento"
+
+#. module: l10n_mx_cfdi
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.view_l10n_mx_cfdi_document_form
+msgid "Documentos Relacionados"
+msgstr "Documentos relacionados"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document__related_document_ids
+msgid "Documentos relacionados"
+msgstr "Documentos relacionados"
+
+#. module: l10n_mx_cfdi
+#: model:ir.ui.menu,name:l10n_mx_cfdi.menu_cfdi_list
+msgid "Documents"
+msgstr "Documentos"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__street_number2
+msgid "Door"
+msgstr "Puerta"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields.selection,name:l10n_mx_cfdi.selection__l10n_mx_cfdi_document__type__e
+msgid "Egreso"
+msgstr "Egreso"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__partner_share
+msgid ""
+"Either customer (not a user), either shared user. Indicated the current "
+"partner is a customer without access or with a limited access created for "
+"sharing data."
+msgstr ""
+"Ya sea cliente (no usuario) o usuario compartido. Indica si el contacto "
+"actual es un cliente sin acceso o con acceso limitado creado para compartir "
+"datos."
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__email
+msgid "Email"
+msgstr "Correo electrónico"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model,name:l10n_mx_cfdi.model_l10n_mx_cfdi_issuer
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document__issuer_id
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_series__issuer_id
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.cfdi_issuer_data
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.default_issuer_data
+msgid "Emisor"
+msgstr "Emisor"
+
+#. module: l10n_mx_cfdi
+#. odoo-python
+#: code:addons/l10n_mx_cfdi/models/cfdi_issuer.py:0
+msgid "Emitter RFC not defined.."
+msgstr "No se ha definido el RFC del emisor."
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__employee
+msgid "Employee"
+msgstr "Empleado"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_res_company__l10n_mx_cfdi_enabled
+msgid "Enable CFDI"
+msgstr "Habilitar CFDI"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_document__l10n_mx_cfdi_enabled
+#: model:ir.model.fields,help:l10n_mx_cfdi.field_res_company__l10n_mx_cfdi_enabled
+msgid "Enable CFDI for this company."
+msgstr "Habilitar CFDI para esta empresa."
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_document__l10n_mx_cfdi_auto
+#: model:ir.model.fields,help:l10n_mx_cfdi.field_res_company__l10n_mx_cfdi_auto
+msgid "Enable to automatically sign CFDI when validating invoices."
+msgstr ""
+"Actívalo para timbrar el CFDI automáticamente al validar las facturas."
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__country_enforce_cities
+msgid "Enforce Cities"
+msgstr "Establecer ciudades"
+
+#. module: l10n_mx_cfdi
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.cfdi_signature_data
+msgid "Enlace de Verificación"
+msgstr "Enlace de verificación"
+
+#. module: l10n_mx_cfdi
+#. odoo-python
+#: code:addons/l10n_mx_cfdi/models/cfdi_service.py:0
+msgid "Error when cancelling the CFDI: %s"
+msgstr "Error al cancelar el CFDI: %s"
+
+#. module: l10n_mx_cfdi
+#. odoo-python
+#: code:addons/l10n_mx_cfdi/models/cfdi_document.py:0
+msgid "Error when cancelling the certificate: %s"
+msgstr "Error al cancelar el certificado: %s"
+
+#. module: l10n_mx_cfdi
+#. odoo-python
+#: code:addons/l10n_mx_cfdi/models/cfdi_service.py:0
+msgid "Error when creating the CFDI: %s"
+msgstr "Error al crear el CFDI: %s"
+
+#. module: l10n_mx_cfdi
+#. odoo-python
+#: code:addons/l10n_mx_cfdi/models/cfdi_document.py:0
+msgid "Error when publishing the certificate: %s"
+msgstr "Error al publicar el certificado: %s"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document__state
+msgid "Estado"
+msgstr "Estado"
+
+#. module: l10n_mx_cfdi
+#. odoo-python
+#: code:addons/l10n_mx_cfdi/models/cfdi_service.py:0
+msgid ""
+"Facturama could not map this CFDI complement (Carta Porte 3.1 and Comercio "
+"Exterior via FacturamaWeb are supported; other complements may not be). "
+"Details: %s"
+msgstr ""
+"Facturama no pudo convertir este complemento del CFDI (se admiten Carta "
+"Porte 3.1 y Comercio Exterior mediante FacturamaWeb; es posible que otros "
+"complementos no). Detalles: %s"
+
+#. module: l10n_mx_cfdi
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.view_l10n_mx_cfdi_document_list
+msgid "Fecha"
+msgstr "Fecha"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_cfdi_service_topup__topup_date
+msgid "Fecha de Adquisición"
+msgstr "Fecha de adquisición"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document__issuing_datetime
+msgid "Fecha de emisión"
+msgstr "Fecha de emisión"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document__signing_date
+msgid "Fecha de timbrado"
+msgstr "Fecha de timbrado"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__phone_sanitized
+msgid ""
+"Field used to store sanitized phone number. Helps speeding up searches and "
+"comparisons."
+msgstr ""
+"Campo utilizado para almacenar el número de teléfono válido. Ayuda a "
+"agilizar las búsquedas y comparaciones."
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document__files_in_cache
+msgid "Files In Cache"
+msgstr "Archivos en caché"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document__cfdi_signature
+msgid "Firma del CFDI"
+msgstr "Firma del CFDI"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document__sat_signature
+msgid "Firma del SAT"
+msgstr "Firma del SAT"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__fiscal_name
+msgid "Fiscal Name"
+msgstr "Razón social"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__tax_regime
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_res_partner__tax_regime
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_res_users__tax_regime
+msgid "Fiscal Regime"
+msgstr "Régimen fiscal"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document__folio
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.l10n_mx_cfdi_series_form_view
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.l10n_mx_cfdi_series_list_view
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.view_l10n_mx_cfdi_document_form
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.view_l10n_mx_cfdi_document_list
+msgid "Folio"
+msgstr "Folio"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__message_follower_ids
+msgid "Followers"
+msgstr "Seguidores"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Seguidores (contactos)"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "Icono de Font Awesome, por ejemplo, fa-tasks"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__email_formatted
+msgid "Format email address \"Name <email@domain>\""
+msgstr "Dirección de correo con formato \"Nombre <correo@dominio>\""
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__email_formatted
+msgid "Formatted Email"
+msgstr "Correo electrónico con formato"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__partner_latitude
+msgid "Geo Latitude"
+msgstr "Geo latitud"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__partner_longitude
+msgid "Geo Longitude"
+msgstr "Geo longitud"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__has_message
+msgid "Has Message"
+msgstr "Tiene un mensaje"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__street_number
+msgid "House"
+msgstr "Casa"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_cfdi_service__id
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_cfdi_service_topup__id
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document__id
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document_relation__id
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__id
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_series__id
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_product_template__id
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_res_company__id
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_res_partner__id
+msgid "ID"
+msgstr "ID"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document__tracking_id
+msgid "ID del documento en el API"
+msgstr "ID del documento en la API"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__im_status
+msgid "IM Status"
+msgstr "Estado de mensajería instantánea"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__activity_exception_icon
+msgid "Icon"
+msgstr "Icono"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "Icono que indica una actividad de excepción."
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "Si está seleccionado, hay nuevos mensajes que requieren tu atención."
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__message_has_error
+msgid "If checked, some messages have a delivery error."
+msgstr "Si está seleccionado, algunos mensajes tienen error de envío."
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__is_blacklisted
+msgid ""
+"If the email address is on the blacklist, the contact won't receive mass "
+"mailing anymore, from any list"
+msgstr ""
+"El contacto ya no recibirá correos masivos de ninguna lista si la dirección "
+"de correo electrónico está en la lista de exclusión."
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__phone_sanitized_blacklisted
+msgid ""
+"If the sanitized phone number is on the blacklist, the contact won't receive"
+" mass mailing sms anymore, from any list"
+msgstr ""
+"El contacto ya no recibirá SMS de envío masivo de ninguna lista si el "
+"teléfono depurado está en la lista de exclusión."
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__image_1920
+msgid "Image"
+msgstr "Imagen"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__image_1024
+msgid "Image 1024"
+msgstr "Imagen 1024"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__image_128
+msgid "Image 128"
+msgstr "Imagen 128"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__image_256
+msgid "Image 256"
+msgstr "Imagen 256"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__image_512
+msgid "Image 512"
+msgstr "Imagen 512"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_series__implementation
+msgid "Implementation"
+msgstr "Implementación"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document__standalone
+msgid "Independiente"
+msgstr "Independiente"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__phone_blacklisted
+msgid ""
+"Indicates if a blacklisted sanitized phone number is a phone number. Helps "
+"distinguish which number is blacklisted             when there is both a "
+"mobile and phone field in a model."
+msgstr ""
+"Indica si el número de teléfono es un número fijo. Sirve para distinguir qué"
+" número está en la lista de exclusión cuando hay un campo de celular y otro "
+"de teléfono fijo en un modelo."
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__industry_id
+msgid "Industry"
+msgstr "Industria"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields.selection,name:l10n_mx_cfdi.selection__l10n_mx_cfdi_document__type__i
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.view_l10n_mx_cfdi_document_search
+msgid "Ingreso"
+msgstr "Ingreso"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__contact_address_inline
+msgid "Inlined Complete Address"
+msgstr "Dirección completa en línea"
+
+#. module: l10n_mx_cfdi
+#. odoo-python
+#: code:addons/l10n_mx_cfdi/models/cfdi_service.py:0
+msgid "Invalid CFDI payload for cancellation."
+msgstr "Los datos del CFDI para la cancelación no son válidos."
+
+#. module: l10n_mx_cfdi
+#. odoo-python
+#: code:addons/l10n_mx_cfdi/models/cfdi_service.py:0
+msgid "Invalid cancellation reason: %s"
+msgstr "Motivo de cancelación no válido: %s"
+
+#. module: l10n_mx_cfdi
+#. odoo-python
+#: code:addons/l10n_mx_cfdi/models/cfdi_service.py:0
+msgid "Invalid digital certificate: %s"
+msgstr "Certificado de sello digital (CSD) no válido: %s"
+
+#. module: l10n_mx_cfdi
+#. odoo-python
+#: code:addons/l10n_mx_cfdi/models/cfdi_issuer.py:0
+msgid "Invoicing service not defined."
+msgstr "No se ha definido el servicio de facturación."
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__message_is_follower
+msgid "Is Follower"
+msgstr "Es un seguidor"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__is_in_call
+msgid "Is In Call"
+msgstr "Está en la llamada"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__is_public
+msgid "Is Public"
+msgstr "Es público"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__is_company
+msgid "Is a Company"
+msgstr "Es una empresa"
+
+#. module: l10n_mx_cfdi
+#. odoo-python
+#: code:addons/l10n_mx_cfdi/models/cfdi_service.py:0
+msgid "Issuer is required to cancel with this PAC."
+msgstr "Este PAC requiere el emisor para cancelar."
+
+#. module: l10n_mx_cfdi
+#. odoo-python
+#: code:addons/l10n_mx_cfdi/models/cfdi_service.py:0
+msgid "Issuer is required to stamp a CFDI."
+msgstr "Se requiere el emisor para timbrar un CFDI."
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_series__issuer_id
+msgid ""
+"Issuer that numbers its CFDI with this series. Leave it empty to share the "
+"series with every issuer that has no series of its own."
+msgstr ""
+"Emisor que numera sus CFDI con esta serie. Déjalo vacío para compartir la "
+"serie con todos los emisores que no tengan una serie propia."
+
+#. module: l10n_mx_cfdi
+#: model:ir.ui.menu,name:l10n_mx_cfdi.menu_cfdi_issuer
+msgid "Issuers"
+msgstr "Emisores"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__function
+msgid "Job Position"
+msgstr "Puesto de trabajo"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__key_file
+msgid "Key File"
+msgstr "Archivo de la llave"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__lang
+msgid "Language"
+msgstr "Idioma"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_cfdi_service__write_uid
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_cfdi_service_topup__write_uid
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document__write_uid
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document_relation__write_uid
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__write_uid
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_series__write_uid
+msgid "Last Updated by"
+msgstr "Última actualización por"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_cfdi_service__write_date
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_cfdi_service_topup__write_date
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document__write_date
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document_relation__write_date
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__write_date
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_series__write_date
+msgid "Last Updated on"
+msgstr "Última actualización el"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document__legacy_without_xml
+msgid "Legacy without XML"
+msgstr "Histórico sin XML"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__main_user_id
+msgid "Main User"
+msgstr "Usuario principal"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__message_has_error
+msgid "Message Delivery error"
+msgstr "Error al enviar el mensaje"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__message_ids
+msgid "Messages"
+msgstr "Mensajes"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_cfdi_service_topup__currency_id
+msgid "Moneda"
+msgstr "Moneda"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "Fecha límite de mi actividad"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_cfdi_service__name
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__name
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_series__name
+msgid "Name"
+msgstr "Nombre"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "Siguiente fecha límite de la actividad"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__activity_summary
+msgid "Next Activity Summary"
+msgstr "Resumen de la siguiente actividad"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__activity_type_id
+msgid "Next Activity Type"
+msgstr "Siguiente tipo de actividad"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_series__number_next
+msgid "Next Number"
+msgstr "Siguiente número"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_series__number_next
+msgid "Next number of this sequence"
+msgstr "Siguiente número de esta secuencia"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_series__number_next_actual
+msgid ""
+"Next number that will be used. This number can be incremented frequently so "
+"the displayed value might already be obsolete"
+msgstr ""
+"Siguiente número que se utilizará. Este número tiende a aumentar con "
+"frecuencia, por lo que es posible que el valor mostrado ya sea obsoleto."
+
+#. module: l10n_mx_cfdi
+#. odoo-python
+#: code:addons/l10n_mx_cfdi/models/cfdi_document.py:0
+msgid ""
+"No cancellation acknowledgment is stored for this document. Re-canceling "
+"with a PAC that returns an acuse is required."
+msgstr ""
+"Este documento no tiene un acuse de cancelación guardado. Es necesario "
+"volver a cancelar con un PAC que devuelva el acuse."
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document__name
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.l10n_mx_cfdi_series_form_view
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.l10n_mx_cfdi_series_list_view
+msgid "Nombre"
+msgstr "Nombre"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document__pdf_filename
+msgid "Nombre del archivo PDF"
+msgstr "Nombre del archivo PDF"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document__xml_filename
+msgid "Nombre del archivo XML"
+msgstr "Nombre del archivo XML"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document__cancellation_request_proof_filename
+msgid "Nombre del archivo de acuse de solicitud de cancelación"
+msgstr "Nombre del archivo de acuse de solicitud de cancelación"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__email_normalized
+msgid "Normalized Email"
+msgstr "Correo electrónico normalizado"
+
+#. module: l10n_mx_cfdi
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.view_l10n_mx_cfdi_document_search
+msgid "Nota de Crédito"
+msgstr "Nota de crédito"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document__is_global_note
+msgid "Nota global"
+msgstr "Nota global"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__comment
+msgid "Notes"
+msgstr "Notas"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Número de acciones"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__message_has_error_counter
+msgid "Number of errors"
+msgstr "Número de errores"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "Número de mensajes que requieren una acción"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Número de mensajes con error de envío"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document__cert_number
+msgid "Número de certificado"
+msgstr "Número de certificado"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document__sat_cert_number
+msgid "Número de certificado del SAT"
+msgstr "Número de certificado del SAT"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_series__padding
+msgid ""
+"Odoo will automatically adds some '0' on the left of the 'Next Number' to "
+"get the required padding size."
+msgstr ""
+"Odoo agregará algunos '0' a la izquierda del 'número siguiente' en "
+"automático para obtener el tamaño del espacio necesario."
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__offline_since
+msgid "Offline since"
+msgstr "Desconectado desde"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_cfdi_service__pac_client_id
+msgid "PAC Client ID"
+msgstr "ID de cliente del PAC"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_cfdi_service__pac_contrato
+msgid "PAC Contract"
+msgstr "Contrato del PAC"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_cfdi_service__pac_country
+msgid "PAC Country"
+msgstr "País del PAC"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document__pac_provider
+msgid "PAC Provider"
+msgstr "Proveedor (PAC)"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_cfdi_service__pac_rfc
+msgid "PAC RFC"
+msgstr "RFC del PAC"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_cfdi_service__pac_requestor
+msgid "PAC Requestor"
+msgstr "Solicitante del PAC"
+
+#. module: l10n_mx_cfdi
+#: model:ir.actions.act_window,name:l10n_mx_cfdi.action_l10n_mx_cfdi_settings
+#: model:ir.ui.menu,name:l10n_mx_cfdi.cfdi_settings_menu
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.action_l10n_mx_cfdi_service_form
+msgid "PAC Settings"
+msgstr "Configuración del PAC"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_cfdi_service__pac_token
+msgid "PAC Token"
+msgstr "Token del PAC"
+
+#. module: l10n_mx_cfdi
+#. odoo-python
+#: code:addons/l10n_mx_cfdi/models/cfdi_service.py:0
+msgid "PAC did not return a PDF document."
+msgstr "El PAC no devolvió un documento PDF."
+
+#. module: l10n_mx_cfdi
+#. odoo-python
+#: code:addons/l10n_mx_cfdi/models/cfdi_document.py:0
+msgid "PAC message: %s"
+msgstr "Mensaje del PAC: %s"
+
+#. module: l10n_mx_cfdi
+#. odoo-python
+#: code:addons/l10n_mx_cfdi/models/cfdi_service.py:0
+msgid "PAC provider is not configured."
+msgstr "El proveedor (PAC) no está configurado."
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__pac_requires_registration
+msgid "Pac Requires Registration"
+msgstr "El PAC requiere registro"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields.selection,name:l10n_mx_cfdi.selection__l10n_mx_cfdi_document__type__p
+msgid "Pago"
+msgstr "Pago"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__parent_name
+msgid "Parent name"
+msgstr "Nombre principal"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__partner_id
+msgid "Partner"
+msgstr "Contacto"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__same_company_registry_partner_id
+msgid "Partner with same Company Registry"
+msgstr "Contacto con el mismo registro de empresa"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__same_vat_partner_id
+msgid "Partner with same Tax ID"
+msgstr "Contacto con el mismo RFC"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_cfdi_service__password
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__key_password
+msgid "Password"
+msgstr "Contraseña"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__payment_form_id
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_res_partner__payment_form_id
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_res_users__payment_form_id
+msgid "Payment Form"
+msgstr "Forma de pago"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__payment_method_id
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_res_partner__payment_method_id
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_res_users__payment_method_id
+msgid "Payment Method"
+msgstr "Método de pago"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields.selection,name:l10n_mx_cfdi.selection__l10n_mx_cfdi_document__state__pending
+msgid "Pendiente"
+msgstr "Pendiente"
+
+#. module: l10n_mx_cfdi
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.cfdi_payment_data
+msgid "Peso Mexicano"
+msgstr "Peso Mexicano"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__phone
+msgid "Phone"
+msgstr "Teléfono"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__phone_sanitized_blacklisted
+msgid "Phone Blacklisted"
+msgstr "Teléfono en la lista de exclusión"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__phone_mobile_search
+msgid "Phone Number"
+msgstr "Número de teléfono"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_cfdi_service_topup__total
+msgid "Precio Total"
+msgstr "Precio total"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_cfdi_service_topup__stamp_price
+msgid "Precio por Folio"
+msgstr "Precio por folio"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_series__prefix
+msgid "Prefix"
+msgstr "Prefijo"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_series__prefix
+msgid "Prefix value of the record for the sequence"
+msgstr "Valor del prefijo del registro para la secuencia"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__property_product_pricelist
+msgid "Pricelist"
+msgstr "Lista de precios"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model,name:l10n_mx_cfdi.model_product_template
+msgid "Product"
+msgstr "Producto"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__properties
+msgid "Properties"
+msgstr "Propiedades"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__properties_base_definition_id
+msgid "Properties Base Definition"
+msgstr "Definición base de las propiedades"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_cfdi_service__provider
+msgid "Provider"
+msgstr "Proveedor (PAC)"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields.selection,name:l10n_mx_cfdi.selection__l10n_mx_cfdi_document__state__published
+msgid "Publicada"
+msgstr "Publicada"
+
+#. module: l10n_mx_cfdi
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.view_l10n_mx_cfdi_document_search
+msgid "Publicados"
+msgstr "Publicados"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_document__legacy_without_xml
+msgid ""
+"Published CFDI without stored stamped XML (typically Facturama-era). "
+"Cancel/download via satcfdi is not available for these documents."
+msgstr ""
+"CFDI publicado sin XML timbrado guardado (normalmente de la época de "
+"Facturama). Para estos documentos no está disponible cancelar ni descargar "
+"mediante satcfdi."
+
+#. module: l10n_mx_cfdi
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.view_cfdi_issuer
+msgid "RFC"
+msgstr "RFC"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document__rfc_prov_certif
+msgid "RFC del proveedor de certificación"
+msgstr "RFC del proveedor de certificación"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__fiscal_name
+msgid "Razón Social del Emisor"
+msgstr "Razón social del emisor"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document__receiver_id
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.cfdi_receiver_data
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.default_receiver_data
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.view_l10n_mx_cfdi_document_search
+msgid "Receptor"
+msgstr "Receptor"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__ref
+msgid "Reference"
+msgstr "Referencia"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__registered
+msgid "Registered"
+msgstr "Registrado"
+
+#. module: l10n_mx_cfdi
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.view_cfdi_issuer
+msgid "Registrar"
+msgstr "Registrar"
+
+#. module: l10n_mx_cfdi
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.view_l10n_mx_cfdi_document_form
+msgid "Relación"
+msgstr "Relación"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__parent_id
+msgid "Related Company"
+msgstr "Empresa relacionada"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document_relation__relation_type_id
+msgid "Relation Type"
+msgstr "Tipo de relación"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__activity_user_id
+msgid "Responsible User"
+msgstr "Usuario responsable"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__rtc_session_ids
+msgid "Rtc Session"
+msgstr "Sesión de comunicación en tiempo real"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__user_id
+msgid "Salesperson"
+msgstr "Vendedor"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_cfdi_service__sandbox_mode
+msgid "Sandbox Mode"
+msgstr "Modo de pruebas"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__phone_sanitized
+msgid "Sanitized Number"
+msgstr "Número depurado"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__self
+msgid "Self"
+msgstr "Propio"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_series__code
+msgid "Sequence Code"
+msgstr "Código de la secuencia"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_series__padding
+msgid "Sequence Size"
+msgstr "Tamaño de la secuencia"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document__serie
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.l10n_mx_cfdi_series_form_view
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.l10n_mx_cfdi_series_list_view
+msgid "Serie"
+msgstr "Serie"
+
+#. module: l10n_mx_cfdi
+#: model:ir.actions.act_window,name:l10n_mx_cfdi.l10n_mx_cfdi_series_action
+msgid "Serie CFDI"
+msgstr "Serie CFDI"
+
+#. module: l10n_mx_cfdi
+#: model:ir.ui.menu,name:l10n_mx_cfdi.cfdi_series_menu
+msgid "Series"
+msgstr "Series"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__service_id
+msgid "Service"
+msgstr "Servicio"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_cfdi_service_topup__service_id
+msgid "Servicio"
+msgstr "Servicio"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__partner_share
+msgid "Share Partner"
+msgstr "Compartir contacto"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_document__standalone
+msgid ""
+"Si está marcado, el certificado no esta relacionado a otros documentos del "
+"sistema"
+msgstr ""
+"Si está marcado, el certificado no está relacionado con otros documentos del"
+" sistema"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__signup_type
+msgid "Signup Token Type"
+msgstr "Tipo de token de registro"
+
+#. module: l10n_mx_cfdi
+#. odoo-python
+#: code:addons/l10n_mx_cfdi/models/cfdi_document.py:0
+msgid "Simulated cancellation (PAC not called)."
+msgstr "Cancelación simulada (no se llamó al PAC)."
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document_relation__source_id
+msgid "Source"
+msgstr "Documento origen"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__specific_property_product_pricelist
+msgid "Specific Property Product Pricelist"
+msgstr "Propiedad específica de la lista de precios del producto"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_cfdi_service__stamps_available
+msgid "Stamps available"
+msgstr "Timbres disponibles"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__state_id
+msgid "State"
+msgstr "Estado"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__application_statistics
+msgid "Stats"
+msgstr "Estadísticas"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"Estado según las actividades\n"
+"Vencida: ya pasó la fecha límite\n"
+"Hoy: hoy es la fecha de la actividad\n"
+"Planeada: futuras actividades."
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_series__number_increment
+msgid "Step"
+msgstr "Incremento"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__street
+msgid "Street"
+msgstr "Calle"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__street_name
+msgid "Street Name"
+msgstr "Nombre de la calle"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__street2
+msgid "Street2"
+msgstr "Calle2"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_series__date_range_ids
+msgid "Subsequences"
+msgstr "Subsecuencias"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_series__suffix
+msgid "Suffix"
+msgstr "Sufijo"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_series__suffix
+msgid "Suffix value of the record for the sequence"
+msgstr "Valor del sufijo del registro para la secuencia"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_cfdi_service__supports_cancel
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document__pac_supports_cancel
+msgid "Supports Cancel"
+msgstr "Admite cancelación"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_cfdi_service__supports_issue
+msgid "Supports Issue"
+msgstr "Admite emisión"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__category_id
+msgid "Tags"
+msgstr "Etiquetas"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document_relation__target_id
+msgid "Target"
+msgstr "Documento destino"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__vat
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.default_issuer_data
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.default_receiver_data
+msgid "Tax ID"
+msgstr "RFC"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__vat_label
+msgid "Tax ID Label"
+msgstr "Etiqueta del RFC"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__country_code
+msgid ""
+"The ISO country code in two chars. \n"
+"You can use this field for quick search."
+msgstr ""
+"El código ISO del país en dos caracteres.\n"
+"Puedes utilizar este campo para realizar una búsqueda rápida."
+
+#. module: l10n_mx_cfdi
+#. odoo-python
+#: code:addons/l10n_mx_cfdi/models/cfdi_document.py:0
+msgid ""
+"The PAC could not cancel CFDI %(cfdi)s: it is still active (often because "
+"related documents block cancellation). PAC message: %(message)s"
+msgstr ""
+"El PAC no pudo cancelar el CFDI %(cfdi)s: sigue vigente (a menudo porque hay"
+" documentos relacionados que impiden la cancelación). Mensaje del PAC: "
+"%(message)s"
+
+#. module: l10n_mx_cfdi
+#. odoo-python
+#: code:addons/l10n_mx_cfdi/models/cfdi_document.py:0
+msgid "The PAC did not return a cancellation acknowledgment (acuse)."
+msgstr "El PAC no devolvió el acuse de cancelación."
+
+#. module: l10n_mx_cfdi
+#. odoo-python
+#: code:addons/l10n_mx_cfdi/models/cfdi_document.py:0
+msgid "The certificate is not cancelled."
+msgstr "El certificado no está cancelado."
+
+#. module: l10n_mx_cfdi
+#. odoo-python
+#: code:addons/l10n_mx_cfdi/models/cfdi_document.py:0
+msgid "The certificate is not in draft."
+msgstr "El certificado no está en borrador."
+
+#. module: l10n_mx_cfdi
+#. odoo-python
+#: code:addons/l10n_mx_cfdi/models/cfdi_document.py:0
+msgid "The configured PAC does not support CFDI cancellation."
+msgstr "El PAC configurado no admite la cancelación de CFDI."
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__user_id
+msgid "The internal user in charge of this contact."
+msgstr "El usuario interno a cargo de este contacto."
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_series__number_increment
+msgid "The next number of the sequence will be incremented by this number"
+msgstr "El siguiente número de la secuencia se incrementará por este número."
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__company_registry
+msgid ""
+"The registry number of the company. Use it if it is different from the Tax "
+"ID. It must be unique across all partners of a same country"
+msgstr ""
+"El número de registro de la empresa. Úsalo si es diferente del RFC. Debe ser"
+" único para todos los contactos del mismo país."
+
+#. module: l10n_mx_cfdi
+#. odoo-python
+#: code:addons/l10n_mx_cfdi/models/cfdi_service.py:0
+msgid "The selected PAC (%s) does not support cancellation."
+msgstr "El PAC seleccionado (%s) no admite la cancelación."
+
+#. module: l10n_mx_cfdi
+#. odoo-python
+#: code:addons/l10n_mx_cfdi/models/cfdi_service.py:0
+msgid "The selected PAC does not provide PDF recovery."
+msgstr "El PAC seleccionado no permite recuperar el PDF."
+
+#. module: l10n_mx_cfdi
+#. odoo-python
+#: code:addons/l10n_mx_cfdi/models/cfdi_service.py:0
+msgid "The selected PAC does not provide XML recovery."
+msgstr "El PAC seleccionado no permite recuperar el XML."
+
+#. module: l10n_mx_cfdi
+#. odoo-python
+#: code:addons/l10n_mx_cfdi/models/cfdi_service.py:0
+msgid "The selected PAC does not support this operation: %s"
+msgstr "El PAC seleccionado no admite esta operación: %s"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__main_user_id
+msgid ""
+"There can be several users related to the same partner. When a single user "
+"is needed, this field attempts to find the most appropriate one."
+msgstr ""
+"Es posible que haya varios usuarios relacionados con el mismo contacto. "
+"Cuando solo necesitas un usuario, este campo intenta encontrar el correcto."
+
+#. module: l10n_mx_cfdi
+#. odoo-python
+#: code:addons/l10n_mx_cfdi/models/cfdi_document.py:0
+msgid ""
+"This CFDI has no stored stamped XML (legacy Facturama document). Cancel it "
+"manually at the SAT / previous PAC or attach the CFDI XML before retrying."
+msgstr ""
+"Este CFDI no tiene XML timbrado guardado (documento histórico de Facturama)."
+" Cancélalo manualmente ante el SAT o en el PAC anterior, o adjunta el XML "
+"del CFDI antes de reintentar."
+
+#. module: l10n_mx_cfdi
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.view_l10n_mx_cfdi_document_form
+msgid ""
+"This CFDI has no stored stamped XML. Cancel and\n"
+"                                PAC recovery are unavailable until the XML is\n"
+"                                attached."
+msgstr ""
+"Este CFDI no tiene XML timbrado guardado. La cancelación y la\n"
+"                                recuperación desde el PAC no están disponibles hasta\n"
+"                                que se adjunte el XML."
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__email_normalized
+msgid ""
+"This field is used to search on email address as the primary email field can"
+" contain more than strictly an email address."
+msgstr ""
+"Este campo se utiliza para buscar en la dirección de correo electrónico, ya "
+"que el campo de correo electrónico principal puede contener más de una "
+"dirección."
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__tz
+msgid "Timezone"
+msgstr "Zona horaria"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__tz_offset
+msgid "Timezone offset"
+msgstr "Compensación de zona horaria"
+
+#. module: l10n_mx_cfdi
+#: model_terms:ir.ui.view,arch_db:l10n_mx_cfdi.view_l10n_mx_cfdi_document_search
+msgid "Tipo"
+msgstr "Tipo"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields.selection,name:l10n_mx_cfdi.selection__l10n_mx_cfdi_document__type__t
+msgid "Traslado"
+msgstr "Traslado"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document__type
+msgid "Type"
+msgstr "Tipo"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "Tipo de la actividad de excepción registrada."
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document__verification_url
+msgid "URL de verificación"
+msgstr "URL de verificación"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__logo_url
+msgid "URL del logo"
+msgstr "URL del logo"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document__uuid
+msgid "UUID"
+msgstr "UUID"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_document__uuid
+msgid "UUID asignado por el SAT"
+msgstr "UUID asignado por el SAT"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_product_product__l10n_mx_cfdi_product_measurement_unit_id
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_product_template__l10n_mx_cfdi_product_measurement_unit_id
+msgid "Unidad de Medida"
+msgstr "Clave de unidad"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__barcode
+msgid "Use a barcode to identify this contact."
+msgstr "Usa un código de barras para identificar este contacto."
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_series__use_date_range
+msgid "Use subsequences per date_range"
+msgstr "Usar subsecuencias por date_range"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__property_product_pricelist
+msgid "Used for sales to the current partner"
+msgstr "Se usa para las ventas al contacto actual"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_cfdi_service__user
+msgid "User"
+msgstr "Usuario"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__user_ids
+msgid "Users"
+msgstr "Usuarios"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_document__version
+msgid "Version"
+msgstr "Versión"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__website
+msgid "Website Link"
+msgstr "Enlace del sitio web"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__tz
+msgid ""
+"When printing documents and exporting/importing data, time values are computed according to this timezone.\n"
+"If the timezone is not set, UTC (Coordinated Universal Time) is used.\n"
+"Anywhere else, time values are computed according to the time offset of your web client."
+msgstr ""
+"Al imprimir documentos y exportar e importar datos, los valores de fechas y horas se calculan con base en esta zona horaria.\n"
+"Si no has configurado una, se usa UTC (Tiempo universal coordinado).\n"
+"En cualquier otro lugar, los valores de tiempo se calculan de acuerdo con el desfase horario de tu cliente web."
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_series__implementation
+msgid ""
+"While assigning a sequence number to a record, the 'no gap' sequence "
+"implementation ensures that each previous sequence number has been assigned "
+"already. While this sequence implementation will not skip any sequence "
+"number upon assignment, there can still be gaps in the sequence if records "
+"are deleted. The 'no gap' implementation is slower than the standard one."
+msgstr ""
+"Al asignar un número de secuencia a un registro, la implementación de "
+"secuencia \"sin espacios\" garantiza que cada número anterior ya se haya "
+"asignado. Aunque esta implementación no omite ningún número al asignarlo, "
+"aún puede haber espacios en la secuencia si eliminas registros. La "
+"implementación \"sin espacios\" es más lenta que la estándar."
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__vat
+msgid "You can use '/' to indicate that the customer has no Tax ID."
+msgstr "Puedes usar \"/\" para indicar que el cliente no tiene RFC."
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,field_description:l10n_mx_cfdi.field_l10n_mx_cfdi_issuer__zip
+msgid "Zip"
+msgstr "Código postal"
+
+#. module: l10n_mx_cfdi
+#: model:ir.model.fields,help:l10n_mx_cfdi.field_l10n_mx_cfdi_document__pac_provider
+msgid "satcfdi PAC code used when the CFDI was stamped."
+msgstr "Código del PAC en satcfdi con el que se timbró el CFDI."
