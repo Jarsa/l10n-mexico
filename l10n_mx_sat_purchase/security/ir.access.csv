@@ -1,0 +1,7 @@
+id,name,model_id,group_id/id,operation,domain
+access_l10n_mx_sat_document_purchase_reconcile,SAT Document: purchase reconcilers read received invoices and credit notes,l10n_mx_sat.document,group_sat_purchase_reconcile,r,"[('document_kind', '=', 'cfdi'), ('direction', '=', 'received'), ('voucher_type', 'in', ['I', 'E'])]"
+access_l10n_mx_sat_document_concept_purchase_reconcile,l10n_mx_sat.document.concept purchase reconcile,l10n_mx_sat.document.concept,group_sat_purchase_reconcile,ru,
+l10n_mx_sat_document_concept_rule_company,SAT CFDI Concept multi-company,l10n_mx_sat.document.concept,,crud,"[('company_id', 'in', company_ids)]"
+access_l10n_mx_sat_purchase_match_purchase_reconcile,l10n_mx_sat.purchase.match purchase reconcile,l10n_mx_sat.purchase.match,group_sat_purchase_reconcile,crud,
+l10n_mx_sat_purchase_match_rule_company,SAT CFDI Purchase Match multi-company,l10n_mx_sat.purchase.match,,crud,"[('company_id', 'in', company_ids)]"
+access_l10n_mx_sat_bill_cancel,l10n_mx_sat.bill.cancel,l10n_mx_sat.bill.cancel,account.group_account_invoice,cru,

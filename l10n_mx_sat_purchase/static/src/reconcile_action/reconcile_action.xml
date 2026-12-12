@@ -1,0 +1,804 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<templates xml:space="preserve">
+    <t t-name="l10n_mx_sat_purchase.Reconcile">
+        <div class="o_action o_l10n_mx_sat_purchase_reconcile">
+            <Layout display="{controlPanel: {}}">
+                <t t-set-slot="control-panel-buttons">
+                    <button
+                        t-if="this.state.document"
+                        class="btn btn-primary text-nowrap o_l10n_mx_sat_purchase_create"
+                        type="button"
+                        t-att-disabled="!this.canCreate"
+                        t-on-click="this.createBill"
+                        t-out="this.createLabel"
+                    />
+                </t>
+                <div class="container-fluid py-2 py-md-3">
+                    <div
+                        class="d-flex align-items-center gap-2 mb-2 mb-md-3"
+                        t-att-class="this.isSmall ? 'flex-nowrap' : 'flex-wrap'"
+                    >
+                        <h1
+                            t-if="!this.isSmall"
+                            class="h4 mb-0 me-3"
+                        >Reconcile SAT CFDIs with purchase orders</h1>
+                        <span
+                            id="l10n_mx_sat_purchase_vendor_label"
+                            class="o_form_label mb-0"
+                        >Vendor</span>
+                        <div
+                            class="o_l10n_mx_sat_purchase_vendor"
+                            t-ref="this.vendorRef"
+                        >
+                            <RecordSelector
+                                resModel="'res.partner'"
+                                resId="this.state.partnerId"
+                                domain="this.partnerDomain"
+                                update.bind="this.onPartnerChange"
+                                placeholder.translate="Choose a vendor"
+                            />
+                        </div>
+                        <span
+                            t-if="this.isBusy or this.state.loadingDocuments"
+                            class="oi oi-spin text-muted"
+                            data-icon="autorenew"
+                            role="status"
+                            aria-label="Loading"
+                            title="Loading"
+                        />
+                    </div>
+                    <ul
+                        t-if="this.isSmall"
+                        class="nav nav-tabs nav-fill mb-2 o_l10n_mx_sat_purchase_tabs"
+                        role="tablist"
+                    >
+                        <li
+                            t-foreach="this.tabs"
+                            t-as="tab"
+                            t-key="tab.name"
+                            class="nav-item"
+                            role="presentation"
+                        >
+                            <button
+                                class="nav-link px-1 o_l10n_mx_sat_purchase_tab"
+                                t-att-class="{'active': tab.name === this.currentTab}"
+                                type="button"
+                                role="tab"
+                                t-att-aria-selected="tab.name === this.currentTab ? 'true' : 'false'"
+                                t-att-disabled="tab.disabled"
+                                t-att-data-tab="tab.name"
+                                t-on-click="() => this.setTab(tab.name)"
+                                t-out="tab.label"
+                            />
+                        </li>
+                    </ul>
+                    <div
+                        t-if="this.state.document"
+                        class="d-flex gap-2 mb-2 mb-md-3 o_l10n_mx_sat_purchase_toolbar"
+                        t-att-class="this.isSmall ? {'d-none': this.currentTab === 'documents'} : 'flex-wrap'"
+                        role="toolbar"
+                        aria-label="Actions"
+                    >
+                        <button
+                            class="btn btn-secondary text-nowrap o_l10n_mx_sat_purchase_suggest"
+                            t-att-class="this.getTabClass('concepts')"
+                            type="button"
+                            t-att-disabled="!this.isEditable or this.isBusy or this.isFullMode"
+                            t-on-click="this.suggest"
+                        >Suggest matches</button>
+                        <button
+                            class="btn btn-secondary text-nowrap o_l10n_mx_sat_purchase_full"
+                            t-att-class="this.getTabClass('lines')"
+                            type="button"
+                            t-att-aria-pressed="this.isFullMode ? 'true' : 'false'"
+                            t-att-disabled="!this.canToggleFull"
+                            t-on-click="this.toggleFullMode"
+                            t-out="this.fullLabel"
+                        />
+                        <button
+                            class="btn btn-secondary text-nowrap o_l10n_mx_sat_purchase_bills_toggle"
+                            t-att-class="this.getTabClass('summary')"
+                            type="button"
+                            t-att-aria-pressed="this.state.bills ? 'true' : 'false'"
+                            t-att-disabled="!this.isEditable or this.isBusy"
+                            t-on-click="this.toggleBills"
+                        >Link to an existing bill</button>
+                    </div>
+                    <div class="row g-3 align-items-start">
+                        <section
+                            class="col-12 col-lg-4 col-xl-2 col-xxl-3 o_l10n_mx_sat_purchase_documents"
+                            t-att-class="this.getTabClass('documents')"
+                            aria-labelledby="l10n_mx_sat_purchase_documents_title"
+                        >
+                            <div class="card">
+                                <div class="card-body d-flex flex-column gap-2">
+                                    <h2
+                                        id="l10n_mx_sat_purchase_documents_title"
+                                        class="h6 mb-0"
+                                    >SAT CFDIs to bill</h2>
+                                    <t t-if="this.state.partnerId">
+                                        <label
+                                            class="form-label mb-0"
+                                            for="l10n_mx_sat_purchase_search"
+                                        >Search</label>
+                                        <input
+                                            id="l10n_mx_sat_purchase_search"
+                                            class="form-control o_l10n_mx_sat_purchase_search"
+                                            type="search"
+                                            placeholder="Folio, UUID…"
+                                            title="Folio, UUID, date or amount"
+                                            t-att-value="this.state.search"
+                                            t-on-input="this.onSearchInput"
+                                        />
+                                        <div
+                                            class="d-flex flex-wrap gap-1"
+                                            role="group"
+                                            aria-label="Filters"
+                                        >
+                                            <button
+                                                class="btn btn-sm rounded-pill o_l10n_mx_sat_purchase_filter_not_billed"
+                                                t-att-class="this.state.filters.notBilled ? 'btn-primary' : 'btn-outline-secondary'"
+                                                type="button"
+                                                t-att-aria-pressed="this.state.filters.notBilled ? 'true' : 'false'"
+                                                t-on-click="() => this.toggleFilter('notBilled')"
+                                            >Not billed</button>
+                                            <button
+                                                class="btn btn-sm rounded-pill o_l10n_mx_sat_purchase_filter_invoices"
+                                                t-att-class="this.state.filters.invoices ? 'btn-primary' : 'btn-outline-secondary'"
+                                                type="button"
+                                                t-att-aria-pressed="this.state.filters.invoices ? 'true' : 'false'"
+                                                t-on-click="() => this.toggleFilter('invoices')"
+                                            >Invoices (I)</button>
+                                            <button
+                                                class="btn btn-sm rounded-pill o_l10n_mx_sat_purchase_filter_credit_notes"
+                                                t-att-class="this.state.filters.creditNotes ? 'btn-primary' : 'btn-outline-secondary'"
+                                                type="button"
+                                                t-att-aria-pressed="this.state.filters.creditNotes ? 'true' : 'false'"
+                                                t-on-click="() => this.toggleFilter('creditNotes')"
+                                            >Credit notes (E)</button>
+                                            <button
+                                                class="btn btn-sm rounded-pill o_l10n_mx_sat_purchase_filter_recent"
+                                                t-att-class="this.state.filters.recent ? 'btn-primary' : 'btn-outline-secondary'"
+                                                type="button"
+                                                t-att-aria-pressed="this.state.filters.recent ? 'true' : 'false'"
+                                                t-on-click="() => this.toggleFilter('recent')"
+                                            >Last 90 days</button>
+                                        </div>
+                                        <p
+                                            class="small text-muted mb-0 o_l10n_mx_sat_purchase_count"
+                                        >
+                                            <t t-out="this.countLabel" />
+                                        </p>
+                                        <div
+                                            t-if="this.state.documents.length"
+                                            class="list-group o_l10n_mx_sat_purchase_document_list"
+                                        >
+                                            <button
+                                                class="list-group-item list-group-item-action d-flex flex-column gap-1 o_l10n_mx_sat_purchase_document"
+                                                t-att-class="{'active': document.id === this.state.document?.id}"
+                                                t-foreach="this.state.documents"
+                                                t-as="document"
+                                                t-key="document.id"
+                                                type="button"
+                                                t-att-aria-current="document.id === this.state.document?.id ? 'true' : 'false'"
+                                                t-att-disabled="this.state.busy"
+                                                t-on-click="() => this.selectDocument(document)"
+                                            >
+                                                <span
+                                                    class="d-flex justify-content-between gap-2 w-100"
+                                                >
+                                                    <strong
+                                                        t-out="this.getFolio(document)"
+                                                    />
+                                                    <span
+                                                        class="fw-bold"
+                                                        t-out="this.formatAmount(document.total, document.currency_code)"
+                                                    />
+                                                </span>
+                                                <span
+                                                    class="d-flex flex-wrap justify-content-between gap-1 w-100 small"
+                                                >
+                                                    <span
+                                                        class="text-nowrap o_l10n_mx_sat_purchase_document_detail"
+                                                        t-out="this.getDocumentDetail(document)"
+                                                    />
+                                                    <span
+                                                        class="badge rounded-pill text-nowrap flex-shrink-0 o_l10n_mx_sat_purchase_status"
+                                                        t-att-class="this.getStatus(document).className"
+                                                        t-att-title="this.getStatus(document).title"
+                                                        t-out="this.getStatus(document).label"
+                                                    />
+                                                </span>
+                                            </button>
+                                        </div>
+                                        <p t-else="" class="text-muted mb-0">
+                                        No CFDI matches the search.
+                                    </p>
+                                        <button
+                                            t-if="this.state.documents.length &lt; this.state.documentCount"
+                                            class="btn btn-secondary o_l10n_mx_sat_purchase_more"
+                                            type="button"
+                                            t-att-disabled="this.state.loadingDocuments"
+                                            t-on-click="() => this.loadDocuments(true)"
+                                            t-out="this.moreLabel"
+                                        />
+                                    </t>
+                                    <p t-else="" class="text-muted mb-0">
+                                    Choose a vendor to see its SAT CFDIs.
+                                </p>
+                                </div>
+                            </div>
+                        </section>
+                        <div
+                            class="col-12 col-lg-8 col-xl-10 col-xxl-9 o_l10n_mx_sat_purchase_column"
+                        >
+                            <div class="row g-3 align-items-start">
+                                <section
+                                    class="col-12 col-xl-5 o_l10n_mx_sat_purchase_column o_l10n_mx_sat_purchase_concepts"
+                                    t-att-class="this.getTabClass('concepts')"
+                                    aria-labelledby="l10n_mx_sat_purchase_concepts_title"
+                                >
+                                    <div class="card">
+                                        <div class="card-body">
+                                            <div
+                                                class="d-flex flex-wrap justify-content-between align-items-baseline gap-2 mb-2"
+                                            >
+                                                <h2
+                                                    id="l10n_mx_sat_purchase_concepts_title"
+                                                    class="h6 mb-0"
+                                                    t-att-class="{'visually-hidden': this.isSmall}"
+                                                >
+                                                    <t t-out="this.conceptsTitle" />
+                                                </h2>
+                                                <span
+                                                    t-if="this.state.document"
+                                                    class="small text-muted"
+                                                >
+                                                    <t t-out="this.documentSummary" />
+                                                </span>
+                                            </div>
+                                            <p
+                                                t-if="!this.state.document"
+                                                class="text-muted mb-0"
+                                            >
+                                    Choose a CFDI of the list.
+                                </p>
+                                            <div
+                                                t-else=""
+                                                class="table-responsive position-relative o_l10n_mx_sat_purchase_scroll"
+                                            >
+                                                <table
+                                                    class="table table-sm align-middle mb-0 o_l10n_mx_sat_purchase_stack"
+                                                >
+                                                    <thead>
+                                                        <tr>
+                                                            <th>
+                                                                <span
+                                                                    class="visually-hidden"
+                                                                >Choose</span>
+                                                            </th>
+                                                            <th>Concept</th>
+                                                            <th
+                                                                class="text-end"
+                                                            >Qty</th>
+                                                            <th
+                                                                class="text-end"
+                                                            >Unit price</th>
+                                                            <th>Status</th>
+                                                        </tr>
+                                                    </thead>
+                                                    <tbody>
+                                                        <tr
+                                                            class="o_l10n_mx_sat_purchase_concept"
+                                                            t-att-class="{'table-active': this.state.selectedConceptIds.includes(concept.id)}"
+                                                            t-foreach="this.state.concepts"
+                                                            t-as="concept"
+                                                            t-key="concept.id"
+                                                        >
+                                                            <td>
+                                                                <label
+                                                                    class="o_l10n_mx_sat_purchase_hit"
+                                                                >
+                                                                    <input
+                                                                        type="checkbox"
+                                                                        class="form-check-input"
+                                                                        t-att-checked="this.state.selectedConceptIds.includes(concept.id) or this.isConceptDone(concept)"
+                                                                        t-att-disabled="this.isBusy or this.isFullMode or concept.no_purchase or !(this.isConceptDone(concept) ? this.canUnmatch : this.isEditable)"
+                                                                        t-att-aria-label="this.getConceptLabel(concept)"
+                                                                        t-on-change="() => this.toggleConcept(concept)"
+                                                                    />
+                                                                </label>
+                                                            </td>
+                                                            <td>
+                                                                <div
+                                                                    class="fw-bold"
+                                                                    t-out="concept.description"
+                                                                />
+                                                                <div
+                                                                    class="small text-muted"
+                                                                >
+                                                                    <t
+                                                                        t-out="this.getConceptDetail(concept)"
+                                                                    />
+                                                                </div>
+                                                            </td>
+                                                            <td
+                                                                class="text-end text-nowrap"
+                                                                t-out="this.formatQuantity(concept.quantity)"
+                                                            />
+                                                            <td
+                                                                class="text-end text-nowrap"
+                                                                t-out="this.formatPrice(concept.price_unit)"
+                                                            />
+                                                            <td class="text-nowrap">
+                                                                <div
+                                                                    class="fw-bold o_l10n_mx_sat_purchase_concept_status"
+                                                                    t-att-class="this.getConceptStatus(concept).className"
+                                                                    t-out="this.getConceptStatus(concept).label"
+                                                                />
+                                                                <button
+                                                                    t-if="this.canToggleNoPurchase(concept)"
+                                                                    class="btn btn-link btn-sm p-0 o_l10n_mx_sat_purchase_no_po"
+                                                                    type="button"
+                                                                    t-att-aria-pressed="concept.no_purchase ? 'true' : 'false'"
+                                                                    t-att-disabled="this.isBusy"
+                                                                    t-on-click="() => this.toggleNoPurchase(concept)"
+                                                                >
+                                                                    <t
+                                                                        t-if="concept.no_purchase"
+                                                                    >Match with a PO</t>
+                                                                    <t
+                                                                        t-else=""
+                                                                    >Add without PO</t>
+                                                                </button>
+                                                            </td>
+                                                        </tr>
+                                                    </tbody>
+                                                </table>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </section>
+                                <div
+                                    t-if="!this.isSmall"
+                                    class="col-12 col-xl-auto sticky-xl-top pt-xl-4 d-flex flex-column align-items-center gap-2"
+                                >
+                                    <button
+                                        type="button"
+                                        class="btn btn-primary o_l10n_mx_sat_purchase_match"
+                                        t-att-disabled="!this.canMatch"
+                                        t-on-click="this.match"
+                                    >Match</button>
+                                    <span
+                                        class="small text-muted text-center o_l10n_mx_sat_purchase_match_hint"
+                                    >
+                            Choose concepts and purchase order lines
+                        </span>
+                                </div>
+                                <section
+                                    class="col-12 col-xl o_l10n_mx_sat_purchase_column o_l10n_mx_sat_purchase_lines"
+                                    t-att-class="this.getTabClass('lines')"
+                                    aria-labelledby="l10n_mx_sat_purchase_lines_title"
+                                >
+                                    <div class="card">
+                                        <div class="card-body">
+                                            <h2
+                                                id="l10n_mx_sat_purchase_lines_title"
+                                                class="h6"
+                                                t-out="this.linesTitle"
+                                            />
+                                            <t t-if="this.state.document">
+                                                <div
+                                                    t-if="this.isFullMode"
+                                                    class="mb-2 o_l10n_mx_sat_purchase_full_orders"
+                                                    role="group"
+                                                    aria-label="Purchase orders of the whole CFDI"
+                                                >
+                                                    <p class="small text-muted mb-1">
+                                                        Choose the purchase orders the CFDI bills whole: the bill takes what is pending of them.
+                                                    </p>
+                                                    <div
+                                                        t-foreach="this.orders"
+                                                        t-as="order"
+                                                        t-key="order.id"
+                                                        class="form-check form-check-inline"
+                                                    >
+                                                        <input
+                                                            t-att-id="'l10n_mx_sat_purchase_full_order_' + order.id"
+                                                            class="form-check-input o_l10n_mx_sat_purchase_full_order"
+                                                            type="checkbox"
+                                                            t-att-checked="this.isOrderChosen(order)"
+                                                            t-att-disabled="this.isBusy or !this.isEditable"
+                                                            t-on-change="() => this.toggleFullOrder(order)"
+                                                        />
+                                                        <label
+                                                            class="form-check-label"
+                                                            t-att-for="'l10n_mx_sat_purchase_full_order_' + order.id"
+                                                            t-out="order.name"
+                                                        />
+                                                    </div>
+                                                </div>
+                                                <div
+                                                    t-elif="this.orders.length"
+                                                    class="d-flex flex-wrap gap-1 mb-2"
+                                                    role="group"
+                                                    aria-label="Purchase orders"
+                                                >
+                                                    <button
+                                                        class="btn btn-sm rounded-pill o_l10n_mx_sat_purchase_order"
+                                                        t-att-class="order.shown ? 'btn-primary' : 'btn-outline-secondary text-decoration-line-through'"
+                                                        t-foreach="this.orders"
+                                                        t-as="order"
+                                                        t-key="order.id"
+                                                        type="button"
+                                                        t-att-aria-pressed="order.shown ? 'true' : 'false'"
+                                                        t-on-click="() => this.toggleOrder(order.id)"
+                                                        t-out="order.name"
+                                                    />
+                                                </div>
+                                                <div
+                                                    t-if="this.state.lines.length"
+                                                    class="table-responsive position-relative o_l10n_mx_sat_purchase_scroll"
+                                                >
+                                                    <table
+                                                        class="table table-sm align-middle mb-0 o_l10n_mx_sat_purchase_stack"
+                                                    >
+                                                        <thead>
+                                                            <tr>
+                                                                <th>
+                                                                    <span
+                                                                        class="visually-hidden"
+                                                                    >Choose</span>
+                                                                </th>
+                                                                <th>PO</th>
+                                                                <th>Product</th>
+                                                                <th
+                                                                    class="text-end"
+                                                                >Pending</th>
+                                                                <th
+                                                                    class="text-end"
+                                                                >PO unit price</th>
+                                                            </tr>
+                                                        </thead>
+                                                        <tbody>
+                                                            <tr
+                                                                class="o_l10n_mx_sat_purchase_line"
+                                                                t-att-class="{
+                                                        'table-active': this.state.selectedLineIds.includes(line.id),
+                                                        'text-muted': line.qty_pending &lt;= 0 and !this.isLineDone(line),
+                                                    }"
+                                                                t-foreach="this.visibleLines"
+                                                                t-as="line"
+                                                                t-key="line.id"
+                                                            >
+                                                                <td>
+                                                                    <label
+                                                                        class="o_l10n_mx_sat_purchase_hit"
+                                                                    >
+                                                                        <input
+                                                                            type="checkbox"
+                                                                            class="form-check-input"
+                                                                            t-att-checked="this.state.selectedLineIds.includes(line.id) or this.isLineDone(line)"
+                                                                            t-att-disabled="this.isBusy or this.isFullMode or (this.isLineDone(line) ? !this.canUnmatch : !this.isEditable or line.qty_pending &lt;= 0)"
+                                                                            t-att-aria-label="this.getLineLabel(line)"
+                                                                            t-on-change="() => this.toggleLine(line)"
+                                                                        />
+                                                                    </label>
+                                                                </td>
+                                                                <td
+                                                                    class="text-nowrap"
+                                                                    t-out="line.order_id[1]"
+                                                                />
+                                                                <td>
+                                                                    <span
+                                                                        class="o_l10n_mx_sat_purchase_line_label"
+                                                                        t-out="line.label"
+                                                                    />
+                                                                    <span
+                                                                        t-if="this.hasChosenUomConflict(line)"
+                                                                        class="oi text-warning ms-1 o_l10n_mx_sat_purchase_uom_conflict"
+                                                                        data-icon="warning"
+                                                                        role="img"
+                                                                        t-att-title="this.uomConflictLabel"
+                                                                        t-att-aria-label="this.uomConflictLabel"
+                                                                    />
+                                                                </td>
+                                                                <td
+                                                                    class="text-end text-nowrap o_l10n_mx_sat_purchase_line_pending"
+                                                                    t-out="this.getLinePending(line)"
+                                                                />
+                                                                <td
+                                                                    class="text-end text-nowrap"
+                                                                    t-out="this.formatAmount(line.price_unit)"
+                                                                />
+                                                            </tr>
+                                                        </tbody>
+                                                    </table>
+                                                </div>
+                                                <p t-else="" class="text-muted mb-0">
+                                        The vendor has no purchase order line this CFDI can take.
+                                    </p>
+                                            </t>
+                                        </div>
+                                    </div>
+                                </section>
+                            </div>
+                            <section
+                                t-if="this.state.bills"
+                                class="card mt-3 o_l10n_mx_sat_purchase_bills"
+                                t-att-class="this.getTabClass('summary')"
+                                aria-labelledby="l10n_mx_sat_purchase_bills_title"
+                            >
+                                <div class="card-body">
+                                    <h2
+                                        id="l10n_mx_sat_purchase_bills_title"
+                                        class="h6"
+                                    >Bills of the vendor without CFDI</h2>
+                                    <p
+                                        t-if="!this.state.bills.length"
+                                        class="text-muted mb-0"
+                                    >The vendor has no bill of this type without CFDI.</p>
+                                    <div t-else="" class="table-responsive">
+                                        <table
+                                            class="table table-sm align-middle mb-0 o_l10n_mx_sat_purchase_stack"
+                                        >
+                                            <thead>
+                                                <tr>
+                                                    <th>Bill</th>
+                                                    <th>Reference</th>
+                                                    <th>Date</th>
+                                                    <th class="text-end">Total</th>
+                                                    <th>Match</th>
+                                                    <th>
+                                                        <span
+                                                            class="visually-hidden"
+                                                        >Link</span>
+                                                    </th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr
+                                                    t-foreach="this.state.bills"
+                                                    t-as="bill"
+                                                    t-key="bill.id"
+                                                    class="o_l10n_mx_sat_purchase_bill"
+                                                >
+                                                    <td t-out="bill.display_name" />
+                                                    <td t-out="bill.ref or ''" />
+                                                    <td
+                                                        class="text-nowrap"
+                                                        t-out="this.getBillDate(bill)"
+                                                    />
+                                                    <td
+                                                        class="text-end text-nowrap"
+                                                        t-out="this.formatAmount(bill.amount_total)"
+                                                    />
+                                                    <td>
+                                                        <span
+                                                            class="badge rounded-pill me-1"
+                                                            t-att-class="badge.className"
+                                                            t-foreach="this.getBillMatches(bill)"
+                                                            t-as="badge"
+                                                            t-key="badge_index"
+                                                            t-out="badge.label"
+                                                        />
+                                                    </td>
+                                                    <td>
+                                                        <button
+                                                            type="button"
+                                                            class="btn btn-sm btn-primary o_l10n_mx_sat_purchase_link_bill"
+                                                            t-att-disabled="this.isBusy"
+                                                            t-on-click="() => this.linkBill(bill)"
+                                                        >Link</button>
+                                                    </td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                            </section>
+                            <section
+                                t-if="this.state.document and this.isFullMode"
+                                class="card mt-3 o_l10n_mx_sat_purchase_full_summary"
+                                t-att-class="this.getTabClass('summary')"
+                                t-ref="this.matchesRef"
+                                aria-labelledby="l10n_mx_sat_purchase_full_title"
+                            >
+                                <div class="card-body">
+                                    <h2
+                                        id="l10n_mx_sat_purchase_full_title"
+                                        class="h6"
+                                    >Whole CFDI → draft bill</h2>
+                                    <p
+                                        t-if="!this.fullSummary"
+                                        class="text-muted mb-0"
+                                    >Choose one or several purchase orders: the bill takes what is pending of them, at their prices and taxes, and the difference with the CFDI goes in a line apart, within the total tolerance.</p>
+                                    <div
+                                        t-else=""
+                                        class="d-flex flex-wrap gap-3 text-muted o_l10n_mx_sat_purchase_full_totals"
+                                    >
+                                        <span>CFDI total <strong
+                                            class="text-body"
+                                            t-out="this.fullSummary.cfdi"
+                                        /></span>
+                                        <span>Pending of the orders <strong
+                                            class="text-body"
+                                            t-out="this.fullSummary.orders"
+                                        /></span>
+                                        <span>Difference <strong
+                                            t-att-class="this.fullSummary.withinTolerance ? 'text-success' : 'text-danger'"
+                                            t-out="this.fullSummary.difference"
+                                        /></span>
+                                        <strong
+                                            t-if="!this.fullSummary.withinTolerance"
+                                            class="text-danger"
+                                        >Beyond the total tolerance: it cannot be billed whole against these orders.</strong>
+                                    </div>
+                                </div>
+                            </section>
+                            <section
+                                t-if="this.state.document and !this.isFullMode"
+                                class="card mt-3 o_l10n_mx_sat_purchase_matches"
+                                t-att-class="this.getTabClass('summary')"
+                                t-ref="this.matchesRef"
+                                aria-labelledby="l10n_mx_sat_purchase_matches_title"
+                            >
+                                <div class="card-body">
+                                    <div
+                                        class="d-flex flex-wrap justify-content-between align-items-baseline gap-2 mb-2"
+                                    >
+                                        <h2
+                                            id="l10n_mx_sat_purchase_matches_title"
+                                            class="h6 mb-0"
+                                        >
+                                            <t t-out="this.matchesTitle" />
+                                        </h2>
+                                        <span
+                                            class="d-flex flex-wrap gap-3 text-muted o_l10n_mx_sat_purchase_totals"
+                                        >
+                                            <span>CFDI subtotal <strong
+                                                class="text-body"
+                                                t-out="this.formatAmount(this.totals.cfdi)"
+                                            /></span>
+                                            <span>Matched <strong
+                                                class="text-body"
+                                                t-out="this.formatAmount(this.totals.matched)"
+                                            /></span>
+                                            <span>Difference <strong
+                                                class="o_l10n_mx_sat_purchase_difference"
+                                                t-att-class="this.totals.balanced ? 'text-success' : 'text-warning-emphasis'"
+                                                t-out="this.formatAmount(this.totals.difference)"
+                                            /></span>
+                                        </span>
+                                    </div>
+                                    <p
+                                        t-if="!this.matchRows.length"
+                                        class="text-muted mb-0 o_l10n_mx_sat_purchase_no_matches"
+                                    >
+                            There are no matches yet. Choose one or several concepts and one or several purchase order lines and click Match, or click Suggest matches. The suggestions come checked and you can uncheck the ones that do not apply; unchecking a concept or a line already matched undoes its matches.
+                        </p>
+                                    <div
+                                        t-else=""
+                                        class="table-responsive position-relative"
+                                    >
+                                        <table
+                                            class="table table-sm align-middle mb-0 o_l10n_mx_sat_purchase_stack"
+                                        >
+                                            <thead>
+                                                <tr>
+                                                    <th>Apply</th>
+                                                    <th>Concept of the CFDI</th>
+                                                    <th>Purchase order line</th>
+                                                    <th
+                                                        class="text-end"
+                                                    >Quantity to bill</th>
+                                                    <th class="text-end">Amount</th>
+                                                    <th>Review</th>
+                                                    <th>
+                                                        <span
+                                                            class="visually-hidden"
+                                                        >Remove</span>
+                                                    </th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr
+                                                    class="o_l10n_mx_sat_purchase_match_row"
+                                                    t-att-class="{'text-muted text-decoration-line-through': !row.applied}"
+                                                    t-foreach="this.matchRows"
+                                                    t-as="row"
+                                                    t-key="row.key"
+                                                >
+                                                    <td>
+                                                        <label
+                                                            class="o_l10n_mx_sat_purchase_hit"
+                                                        >
+                                                            <input
+                                                                type="checkbox"
+                                                                class="form-check-input o_l10n_mx_sat_purchase_apply"
+                                                                aria-label="Apply this match"
+                                                                t-att-checked="row.applied"
+                                                                t-att-disabled="this.isBusy or !(row.applied ? this.canUnmatch : this.isEditable)"
+                                                                t-on-change="() => this.toggleApply(row)"
+                                                            />
+                                                        </label>
+                                                    </td>
+                                                    <td>
+                                                        <t
+                                                            t-out="row.concept?.description or row.concept_id[1]"
+                                                        />
+                                                        <span
+                                                            t-if="row.suggested"
+                                                            class="badge rounded-pill text-bg-info ms-1 o_l10n_mx_sat_purchase_suggested"
+                                                        >Suggested</span>
+                                                    </td>
+                                                    <td t-out="row.lineLabel" />
+                                                    <td class="text-end text-nowrap">
+                                                        <input
+                                                            type="number"
+                                                            step="any"
+                                                            min="0"
+                                                            class="form-control form-control-sm d-inline-block text-end o_l10n_mx_sat_purchase_quantity"
+                                                            aria-label="Quantity to bill"
+                                                            t-att-value="row.quantity"
+                                                            t-att-disabled="!row.editable or this.isBusy"
+                                                            t-on-change="(ev) => this.setQuantity(row, ev)"
+                                                        />
+                                                        <span
+                                                            t-if="row.line"
+                                                            class="ms-1 small text-muted"
+                                                            t-out="row.line.uom_id[1]"
+                                                        />
+                                                    </td>
+                                                    <td
+                                                        class="text-end text-nowrap"
+                                                        t-out="this.formatAmount(row.price_subtotal)"
+                                                    />
+                                                    <td
+                                                        class="o_l10n_mx_sat_purchase_review"
+                                                        t-att-class="row.review.className"
+                                                    >
+                                                        <div
+                                                            t-foreach="row.review.labels"
+                                                            t-as="label"
+                                                            t-key="label_index"
+                                                            t-out="label"
+                                                        />
+                                                    </td>
+                                                    <td>
+                                                        <button
+                                                            type="button"
+                                                            class="btn btn-sm btn-secondary o_l10n_mx_sat_purchase_remove"
+                                                            aria-label="Remove the match"
+                                                            t-att-disabled="!this.canUnmatch or this.isBusy"
+                                                            t-on-click="() => this.removeMatch(row)"
+                                                        >Remove</button>
+                                                    </td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                            </section>
+                        </div>
+                    </div>
+                    <div
+                        t-if="this.isSmall and !this.isFullMode and ['concepts', 'lines'].includes(this.currentTab)"
+                        class="sticky-bottom bg-view border-top mt-3 py-2 d-flex align-items-center gap-2 o_l10n_mx_sat_purchase_panel"
+                    >
+                        <span
+                            class="small flex-grow-1 o_l10n_mx_sat_purchase_selection"
+                            t-out="this.selectionLabel"
+                        />
+                        <button
+                            type="button"
+                            class="btn btn-primary o_l10n_mx_sat_purchase_match"
+                            t-att-disabled="!this.canMatch"
+                            t-on-click="this.match"
+                        >Match</button>
+                    </div>
+                </div>
+            </Layout>
+        </div>
+    </t>
+</templates>
