@@ -1254,8 +1254,8 @@ class TestPurchaseMatch(PurchaseMatchCommon, TransactionCase):
             self.env.ref("uom.product_uom_unit") | self.env.ref("uom.product_uom_kgm"),
         )
         self.assertBillIsCfdi(document)
-        # purchase converts the bill quantities rounding up
-        self.assertEqual(egg_line.qty_invoiced, 1.09)
+        # purchase converts the bill quantities to the nearest
+        self.assertEqual(egg_line.qty_invoiced, 1.08)
         self.assertEqual(steel_line_2.qty_invoiced, 1.26)
         # 1254 kg are 1.25 tons, rounded down
         other = self._create_document(
@@ -1326,27 +1326,27 @@ class TestPurchaseMatch(PurchaseMatchCommon, TransactionCase):
         egg_line_2 = order.order_line[0].copy({"order_id": order.id, "product_qty": 2})
         unit, kilogram = CFDI_UNITS
         # The last CFDI of the line finds 0.01 less than it needs: purchase
-        # rounds up the quantities billed in another unit
+        # rounds the quantities billed in another unit, 1.125 dozens to 1.13
         self._bill_concept(
-            "AAAAAAAA-0000-0000-0000-000000000060", egg_line, 13, 10, unit
+            "AAAAAAAA-0000-0000-0000-000000000060", egg_line, 13.5, 10, unit
         )
-        self.assertEqual(egg_line.qty_invoiced, 1.09)
+        self.assertEqual(egg_line.qty_invoiced, 1.13)
         self._bill_concept(
-            "AAAAAAAA-0000-0000-0000-000000000061", egg_line, 11, 10, unit
+            "AAAAAAAA-0000-0000-0000-000000000061", egg_line, 10.5, 10, unit
         )
-        self.assertEqual(egg_line.qty_invoiced, 2.01)
+        self.assertEqual(egg_line.qty_invoiced, 2.0)
         for uuid in ("62", "63", "64"):
             self._bill_concept(
                 f"AAAAAAAA-0000-0000-0000-0000000000{uuid}", egg_line_2, 8, 10, unit
             )
-        self.assertEqual(egg_line_2.qty_invoiced, 2.01)
+        self.assertEqual(egg_line_2.qty_invoiced, 2.0)
         self._bill_concept(
             "AAAAAAAA-0000-0000-0000-000000000065", steel_line, 1254, 20, kilogram
         )
         self._bill_concept(
             "AAAAAAAA-0000-0000-0000-000000000066", steel_line, 746, 20, kilogram
         )
-        self.assertEqual(steel_line.qty_invoiced, 2.01)
+        self.assertEqual(steel_line.qty_invoiced, 2.0)
 
     def test_discount_not_exact(self):
         self.order.button_cancel()
@@ -1683,12 +1683,21 @@ class TestPurchaseMatch(PurchaseMatchCommon, TransactionCase):
         third = self._match_concept(
             "AAAAAAAA-0000-0000-0000-000000000097", line, 11, unit
         )
+        self.assertEqual(first.purchase_match_ids.quantity, 1.08)
         self.assertEqual(second.purchase_match_ids.quantity, 0.01)
         self.assertEqual(third.purchase_match_ids.quantity, 0.91)
-        self._bill_document(first)
-        with self._patch_units(second, [unit]):
+        Concept = self.registry["l10n_mx_sat.document.concept"]
+        # Every concept in pieces: the 0.08 pieces left of the third one are
+        # the rounding of the dozens of the other drafts
+        with patch.object(
+            Concept, "_get_uom_from_unit_code", lambda c: self.env.ref(unit)
+        ):
+            self.assertEqual(third.purchase_match_state, "ready")
+            third.action_purchase_create_bill()
+            # 11 pieces are billed as 0.92 dozens: the 0.01 of the second one
             with self.assertRaisesText(UserError, "has nothing left to bill"):
                 second.action_purchase_create_bill()
+        self.assertBillIsCfdi(third)
 
     def test_three_cfdis_one_line(self):
         order = self._create_uom_order()
@@ -1791,24 +1800,25 @@ class TestPurchaseMatch(PurchaseMatchCommon, TransactionCase):
         line = order.order_line[2]
         unit = "uom.product_uom_unit"
         first = self._match_concept(
-            "AAAAAAAA-0000-0000-0000-000000000087", line, 11, unit
+            "AAAAAAAA-0000-0000-0000-000000000087", line, 10.5, unit
         )
         second = self._match_concept(
-            "AAAAAAAA-0000-0000-0000-000000000088", line, 13, unit
+            "AAAAAAAA-0000-0000-0000-000000000088", line, 13.5, unit
         )
-        self.assertEqual(first.purchase_match_ids.quantity, 0.92)
-        self.assertEqual(second.purchase_match_ids.quantity, 1.08)
+        self.assertEqual(first.purchase_match_ids.quantity, 0.88)
+        self.assertEqual(second.purchase_match_ids.quantity, 1.12)
         with self._patch_units(second, [unit]):
             second.action_purchase_create_bill()
-        self.assertEqual(line.qty_to_invoice, 0.91)
+        # 13.5 pieces are billed as 1.13 dozens
+        self.assertEqual(line.qty_to_invoice, 0.87)
         # The match of the first one takes the 0.01 off and bills the CFDI
         with self._patch_units(first, [unit]):
             self.assertEqual(first.purchase_match_state, "ready")
             first.action_purchase_create_bill()
-        self.assertEqual(first.purchase_match_ids.quantity, 0.91)
-        self.assertEqual(first.vendor_bill_id.invoice_line_ids.quantity, 11.0)
+        self.assertEqual(first.purchase_match_ids.quantity, 0.87)
+        self.assertEqual(first.vendor_bill_id.invoice_line_ids.quantity, 10.5)
         self.assertBillIsCfdi(first)
-        self.assertEqual(line.qty_invoiced, 2.01)
+        self.assertEqual(line.qty_invoiced, 2.0)
 
     def test_purchase_documents_queries(self):
         self.order.button_cancel()

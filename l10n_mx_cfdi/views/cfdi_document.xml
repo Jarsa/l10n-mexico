@@ -63,9 +63,9 @@
                 <field name="receiver_id" />
                 <field name="uuid" />
                 <field name="state" widget="badge" />
-                <field name="pdf_file" widget="file" filename="pdf_filename" />
+                <field name="pdf_file" widget="binary" filename="pdf_filename" />
                 <field name="pdf_filename" column_invisible='1' />
-                <field name="xml_file" widget="file" filename="xml_filename" />
+                <field name="xml_file" widget="binary" filename="xml_filename" />
                 <field name="xml_filename" column_invisible='1' />
             </list>
         </field>
@@ -106,13 +106,13 @@
                             <field name="files_in_cache" invisible="1" />
                             <field
                                 name="pdf_file"
-                                widget="file"
+                                widget="binary"
                                 filename="pdf_filename"
                             />
                             <field name="pdf_filename" invisible='1' />
                             <field
                                 name="xml_file"
-                                widget="file"
+                                widget="binary"
                                 filename="xml_filename"
                             />
                             <field name="xml_filename" invisible='1' />
@@ -130,7 +130,7 @@
                                 />
                                 <field
                                     name="cancellation_request_proof_file"
-                                    widget="file"
+                                    widget="binary"
                                     filename="cancellation_request_proof_filename"
                                     invisible="state != 'canceled'"
                                 />

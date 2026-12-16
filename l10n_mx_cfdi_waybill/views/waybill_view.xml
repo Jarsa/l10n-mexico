@@ -95,9 +95,9 @@
                 <field name="create_date" string="Fecha" />
                 <field name="receiver_id" />
                 <field name="state" />
-                <field name="pdf_file" widget="file" filename="pdf_filename" />
+                <field name="pdf_file" widget="binary" filename="pdf_filename" />
                 <field name="pdf_filename" column_invisible="1" />
-                <field name="xml_file" widget="file" filename="xml_filename" />
+                <field name="xml_file" widget="binary" filename="xml_filename" />
                 <field name="xml_filename" column_invisible="1" />
             </list>
         </field>
