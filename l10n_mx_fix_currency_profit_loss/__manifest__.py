@@ -1,5 +1,5 @@
 # Copyright 2025 Jarsa
-# License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl.html).
+# License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl.html).
 
 {
     "name": "Fix Currency Profit and Loss",
@@ -8,7 +8,7 @@
     "summary": "Fix Currency Profit and Loss Calculations",
     "author": "Jarsa, Odoo Community Association (OCA)",
     "website": "https://github.com/OCA/l10n-mexico",
-    "license": "AGPL-3",
+    "license": "LGPL-3",
     "installable": True,
     "application": False,
     "depends": [
